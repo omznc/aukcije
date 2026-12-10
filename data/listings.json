@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T18:43:56.396Z",
-  "count": 3019,
+  "generatedAt": "2026-12-10T20:37:24.514Z",
+  "count": 3026,
   "listings": [
     {
       "id": "65-229126",
@@ -257,7 +257,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.674Z"
+      "scrapedAt": "2026-12-10T20:37:23.928Z"
     },
     {
       "id": "65-229121",
@@ -328,6 +328,66 @@
       "scrapedAt": "2026-12-03T18:39:08.914Z"
     },
     {
+      "id": "80-233832",
+      "articleId": 233832,
+      "court": "Osnovni sud u Bijeljini",
+      "courtId": 80,
+      "entity": "RS",
+      "caseNumber": "80 0 I 170309 25 I",
+      "saleType": "nekretnine",
+      "title": "Prodaja nepokretnosti u izvršnom postupku (k.o. Bijeljina 2)",
+      "headline": "Njiva 1079 m² i dvorište, Bijeljina",
+      "itemDescription": "Katastarska čestica 5007/1 njiva 1. klase površine 1079 m², katastarska čestica 5034 stambeni objekat 38 m², ostali objekti 13 m² (porušeni), dvorište 333 m², ukupno 1463 m²",
+      "itemTags": [
+        "zemljiste",
+        "kuca"
+      ],
+      "cadastral": {
+        "kc": [
+          "5007/1",
+          "5034"
+        ],
+        "zkUlozak": [
+          "4921"
+        ],
+        "ko": [
+          "Bijeljina 2"
+        ]
+      },
+      "location": {
+        "municipality": "Bijeljina",
+        "settlement": "Bijeljina"
+      },
+      "appraisedValue": null,
+      "startingPrice": null,
+      "deposit": null,
+      "auctionRound": "prvo",
+      "saleMethod": "usmeno-javno-nadmetanje",
+      "saleDate": "2027-02-01",
+      "saleTime": "12:00",
+      "auctionLocation": "Osnovni sud u Bijeljini, sudnica broj 18",
+      "viewingInfo": null,
+      "publishedDate": "2026-12-10",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/80/article/233832",
+      "documents": [
+        {
+          "id": 233714,
+          "name": "Zaključak kojim se određuje prvo ročište za prodaju nepokretnih stvari",
+          "type": "DOCX",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/233714",
+          "sha256": null
+        }
+      ],
+      "language": "Sc",
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "inline",
+        "confidence": 0.63,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:23.931Z"
+    },
+    {
       "id": "80-208116",
       "articleId": 208116,
       "court": "Osnovni sud u Bijeljini",
@@ -371,7 +431,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.371Z"
+      "scrapedAt": "2026-12-10T20:37:24.459Z"
     },
     {
       "id": "90-213610",
@@ -431,7 +491,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.681Z"
+      "scrapedAt": "2026-12-10T20:37:23.936Z"
     },
     {
       "id": "161-233395",
@@ -548,6 +608,57 @@
         "llm": true
       },
       "scrapedAt": "2026-12-09T02:18:43.756Z"
+    },
+    {
+      "id": "33-233834",
+      "articleId": 233834,
+      "court": "Općinski sud u Živinicama",
+      "courtId": 33,
+      "entity": "FBiH",
+      "caseNumber": "33 0 I 086673 26 Kom",
+      "saleType": "namjestaj",
+      "title": "Zaključak o prodaji pokretne stvari",
+      "headline": "Ugaona garnitura",
+      "itemDescription": "Ugaona garnitura",
+      "itemTags": [
+        "stolice"
+      ],
+      "cadastral": null,
+      "location": {
+        "municipality": "Živinice",
+        "settlement": null
+      },
+      "appraisedValue": {
+        "amount": 1000,
+        "currency": "BAM"
+      },
+      "startingPrice": null,
+      "deposit": null,
+      "auctionRound": "drugo",
+      "saleMethod": "usmeno-javno-nadmetanje",
+      "saleDate": "2027-01-20",
+      "saleTime": "08:00",
+      "auctionLocation": "Općinski sud u Živinicama, kancelarija broj 7",
+      "viewingInfo": null,
+      "publishedDate": "2026-12-10",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/33/article/233834",
+      "documents": [
+        {
+          "id": 233716,
+          "name": "II prodaja pokretne stvari 86673 ",
+          "type": "DOC",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/233716",
+          "sha256": "8d6dfff1ae9ff444c181afa248f9246991100b0bdf26ec8103773764f63c7f27"
+        }
+      ],
+      "language": "B",
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "doc",
+        "confidence": 0.88,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:23.945Z"
     },
     {
       "id": "33-231976",
@@ -675,7 +786,7 @@
         "confidence": 0.5,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.854Z"
+      "scrapedAt": "2026-12-10T20:37:24.072Z"
     },
     {
       "id": "23-231911",
@@ -729,7 +840,7 @@
         "confidence": 0.5,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.855Z"
+      "scrapedAt": "2026-12-10T20:37:24.073Z"
     },
     {
       "id": "23-227003",
@@ -2064,65 +2175,6 @@
       "scrapedAt": "2026-12-02T14:20:21.804Z"
     },
     {
-      "id": "90-222171",
-      "articleId": 222171,
-      "court": "Osnovni sud Brčko distrikta BiH",
-      "courtId": 90,
-      "entity": "BD",
-      "caseNumber": "96 0 Ip 164691 24 Ip",
-      "saleType": "nekretnine",
-      "title": "Prva prodaja nekretnina - 24.12.2026. godine u predmetu 96 0 Ip 164691 24 Ip",
-      "headline": "Njiva 3.922 m², Dubrave",
-      "itemDescription": "Njiva 7. klase, k.č. 1483/3 Dubrave, površine 3922 m2, zk.ul. 1362 k.o. Dubrave",
-      "itemTags": [
-        "zemljiste"
-      ],
-      "cadastral": {
-        "kc": [
-          "1483/3"
-        ],
-        "zkUlozak": [
-          "1362"
-        ],
-        "ko": [
-          "Dubrave"
-        ]
-      },
-      "location": {
-        "municipality": "Brčko",
-        "settlement": "Dubrave"
-      },
-      "appraisedValue": {
-        "amount": 12483.43,
-        "currency": "BAM"
-      },
-      "startingPrice": {
-        "amount": 6242.22,
-        "currency": "BAM"
-      },
-      "deposit": {
-        "amount": 1248.44,
-        "currency": "BAM"
-      },
-      "auctionRound": "prvo",
-      "saleMethod": "usmeno-javno-nadmetanje",
-      "saleDate": "2026-12-24",
-      "saleTime": "08:30",
-      "auctionLocation": "Osnovni sud Brčko distrikta BiH, sudnica broj 16",
-      "viewingInfo": null,
-      "publishedDate": "2026-11-23",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/222171",
-      "documents": [],
-      "language": "B",
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "inline",
-        "confidence": 1,
-        "llm": true
-      },
-      "scrapedAt": "2026-12-09T18:43:55.685Z"
-    },
-    {
       "id": "90-222169",
       "articleId": 222169,
       "court": "Osnovni sud Brčko distrikta BiH",
@@ -2193,7 +2245,66 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.690Z"
+      "scrapedAt": "2026-12-10T20:37:23.940Z"
+    },
+    {
+      "id": "90-222171",
+      "articleId": 222171,
+      "court": "Osnovni sud Brčko distrikta BiH",
+      "courtId": 90,
+      "entity": "BD",
+      "caseNumber": "96 0 Ip 164691 24 Ip",
+      "saleType": "nekretnine",
+      "title": "Prva prodaja nekretnina - 24.12.2026. godine u predmetu 96 0 Ip 164691 24 Ip",
+      "headline": "Njiva 3.922 m², Dubrave",
+      "itemDescription": "Njiva 7. klase, k.č. 1483/3 Dubrave, površine 3922 m2, zk.ul. 1362 k.o. Dubrave",
+      "itemTags": [
+        "zemljiste"
+      ],
+      "cadastral": {
+        "kc": [
+          "1483/3"
+        ],
+        "zkUlozak": [
+          "1362"
+        ],
+        "ko": [
+          "Dubrave"
+        ]
+      },
+      "location": {
+        "municipality": "Brčko",
+        "settlement": "Dubrave"
+      },
+      "appraisedValue": {
+        "amount": 12483.43,
+        "currency": "BAM"
+      },
+      "startingPrice": {
+        "amount": 6242.22,
+        "currency": "BAM"
+      },
+      "deposit": {
+        "amount": 1248.44,
+        "currency": "BAM"
+      },
+      "auctionRound": "prvo",
+      "saleMethod": "usmeno-javno-nadmetanje",
+      "saleDate": "2026-12-24",
+      "saleTime": "08:30",
+      "auctionLocation": "Osnovni sud Brčko distrikta BiH, sudnica broj 16",
+      "viewingInfo": null,
+      "publishedDate": "2026-11-23",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/222171",
+      "documents": [],
+      "language": "B",
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "inline",
+        "confidence": 1,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:23.943Z"
     },
     {
       "id": "161-229125",
@@ -2794,7 +2905,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.702Z"
+      "scrapedAt": "2026-12-10T20:37:23.951Z"
     },
     {
       "id": "90-219371",
@@ -2850,7 +2961,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.713Z"
+      "scrapedAt": "2026-12-10T20:37:23.955Z"
     },
     {
       "id": "80-213799",
@@ -3089,7 +3200,7 @@
         "confidence": 0.5,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.856Z"
+      "scrapedAt": "2026-12-10T20:37:24.073Z"
     },
     {
       "id": "80-217751",
@@ -3211,7 +3322,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.707Z"
+      "scrapedAt": "2026-12-10T20:37:23.965Z"
     },
     {
       "id": "42-222086",
@@ -3767,6 +3878,66 @@
       "scrapedAt": "2026-11-06T12:45:13.720Z"
     },
     {
+      "id": "90-214535",
+      "articleId": 214535,
+      "court": "Osnovni sud Brčko distrikta BiH",
+      "courtId": 90,
+      "entity": "BD",
+      "caseNumber": "96 0 I 159718 23 I",
+      "saleType": "nekretnine",
+      "title": "Druga prodaja nekretnina - 17.12.2026. godine u predmetu 96 0 I 159718 23 I",
+      "headline": "Poslovni objekat 2272 m², Dubrave, Brčko",
+      "itemDescription": "Poslovni objekat površine 2272 m² (k.č. 393/2, Ekonomsko dvorište i poslovni objekat), poslovni prostor broj 64 površine 17 m² u prizemlju, Dubrave",
+      "itemTags": [
+        "poslovni"
+      ],
+      "cadastral": {
+        "kc": [
+          "393/2"
+        ],
+        "zkUlozak": [
+          "2624",
+          "2688"
+        ],
+        "ko": [
+          "Dubrave"
+        ]
+      },
+      "location": {
+        "municipality": "Brčko",
+        "settlement": "Dubrave"
+      },
+      "appraisedValue": {
+        "amount": 27783.47,
+        "currency": "BAM"
+      },
+      "startingPrice": {
+        "amount": 9261.16,
+        "currency": "BAM"
+      },
+      "deposit": {
+        "amount": 2778.35,
+        "currency": "BAM"
+      },
+      "auctionRound": "drugo",
+      "saleMethod": "usmeno-javno-nadmetanje",
+      "saleDate": "2026-12-17",
+      "saleTime": "08:00",
+      "auctionLocation": "Osnovni sud Brčko distrikta BiH, sudnica broj 16",
+      "viewingInfo": null,
+      "publishedDate": "2026-11-12",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/214535",
+      "documents": [],
+      "language": "B",
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "inline",
+        "confidence": 1,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:23.958Z"
+    },
+    {
       "id": "90-214538",
       "articleId": 214538,
       "court": "Osnovni sud Brčko distrikta BiH",
@@ -3835,7 +4006,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.717Z"
+      "scrapedAt": "2026-12-10T20:37:23.961Z"
     },
     {
       "id": "90-214533",
@@ -3897,67 +4068,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.721Z"
-    },
-    {
-      "id": "90-214535",
-      "articleId": 214535,
-      "court": "Osnovni sud Brčko distrikta BiH",
-      "courtId": 90,
-      "entity": "BD",
-      "caseNumber": "96 0 I 159718 23 I",
-      "saleType": "nekretnine",
-      "title": "Druga prodaja nekretnina - 17.12.2026. godine u predmetu 96 0 I 159718 23 I",
-      "headline": "Poslovni objekat 2272 m², Dubrave, Brčko",
-      "itemDescription": "Poslovni objekat površine 2272 m² (k.č. 393/2, Ekonomsko dvorište i poslovni objekat), poslovni prostor broj 64 površine 17 m² u prizemlju, Dubrave",
-      "itemTags": [
-        "poslovni"
-      ],
-      "cadastral": {
-        "kc": [
-          "393/2"
-        ],
-        "zkUlozak": [
-          "2624",
-          "2688"
-        ],
-        "ko": [
-          "Dubrave"
-        ]
-      },
-      "location": {
-        "municipality": "Brčko",
-        "settlement": "Dubrave"
-      },
-      "appraisedValue": {
-        "amount": 27783.47,
-        "currency": "BAM"
-      },
-      "startingPrice": {
-        "amount": 9261.16,
-        "currency": "BAM"
-      },
-      "deposit": {
-        "amount": 2778.35,
-        "currency": "BAM"
-      },
-      "auctionRound": "drugo",
-      "saleMethod": "usmeno-javno-nadmetanje",
-      "saleDate": "2026-12-17",
-      "saleTime": "08:00",
-      "auctionLocation": "Osnovni sud Brčko distrikta BiH, sudnica broj 16",
-      "viewingInfo": null,
-      "publishedDate": "2026-11-12",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/214535",
-      "documents": [],
-      "language": "B",
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "inline",
-        "confidence": 1,
-        "llm": true
-      },
-      "scrapedAt": "2026-12-09T18:43:55.726Z"
+      "scrapedAt": "2026-12-10T20:37:23.968Z"
     },
     {
       "id": "90-214537",
@@ -4017,7 +4128,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.731Z"
+      "scrapedAt": "2026-12-10T20:37:23.971Z"
     },
     {
       "id": "42-222084",
@@ -4693,6 +4804,282 @@
       "scrapedAt": "2026-10-27T21:09:22.930Z"
     },
     {
+      "id": "32-233844",
+      "articleId": 233844,
+      "court": "Općinski sud u Tuzli",
+      "courtId": 32,
+      "entity": "FBiH",
+      "caseNumber": "32 0 St 498925 25 St",
+      "saleType": "ostalo",
+      "title": "Rješenje kojim se otvara stečajni postupak nad imovinom dužnika „ASNIDIJA“ d.o.o. za proizvodnju i promet roba i usluga, export-import Živinice - 32 0 St 498925 25 St",
+      "headline": "Stečajni postupak nad imovinom „ASNIDIJA“ d.o.o. Živinice",
+      "itemDescription": null,
+      "itemTags": [
+        "putnicko",
+        "teretno",
+        "trgovacka"
+      ],
+      "cadastral": null,
+      "location": {
+        "municipality": "Tuzla",
+        "settlement": null
+      },
+      "appraisedValue": {
+        "amount": 10000,
+        "currency": "BAM"
+      },
+      "startingPrice": null,
+      "deposit": null,
+      "auctionRound": "nepoznato",
+      "saleMethod": "nepoznato",
+      "saleDate": "2026-12-10",
+      "saleTime": "14:00",
+      "auctionLocation": "Općinskog suda u Tuzli, zk ured Općinskog suda u Živinicama, Službe za geodetske i imovinsko-pravne poslove Grada Živinice",
+      "viewingInfo": null,
+      "publishedDate": "2026-12-10",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/32/article/233844",
+      "documents": [
+        {
+          "id": 233727,
+          "name": "Rješenje",
+          "type": "PDF",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/233727",
+          "sha256": "96fbf03a2334f153d425cf0c9098285313805d767b2b954fff05ca7ed687edf7"
+        }
+      ],
+      "language": null,
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "pdf",
+        "confidence": 0.5,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:24.094Z"
+    },
+    {
+      "id": "32-233982",
+      "articleId": 233982,
+      "court": "Općinski sud u Tuzli",
+      "courtId": 32,
+      "entity": "FBiH",
+      "caseNumber": "32 0 St 504237 26 St",
+      "saleType": "nekretnine",
+      "title": "Rješenje o visini predujma za otvaranje stečajnog postupka „SAMING“ d.o.o. za proizvodnju, trgovinu i usluge Gračanica",
+      "headline": null,
+      "itemDescription": null,
+      "itemTags": [],
+      "cadastral": null,
+      "location": {
+        "municipality": "Tuzla",
+        "settlement": null
+      },
+      "appraisedValue": {
+        "amount": 28771.7,
+        "currency": "BAM"
+      },
+      "startingPrice": null,
+      "deposit": {
+        "amount": 5000,
+        "currency": "BAM"
+      },
+      "auctionRound": "nepoznato",
+      "saleMethod": "nepoznato",
+      "saleDate": "2026-12-10",
+      "saleTime": null,
+      "auctionLocation": "Općinskog suda u Tuzli i javnog objavljivanja u Sl",
+      "viewingInfo": null,
+      "publishedDate": "2026-12-10",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/32/article/233982",
+      "documents": [
+        {
+          "id": 233876,
+          "name": "Rješenje",
+          "type": "PDF",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/233876",
+          "sha256": "a16afa4685f5729681ecc3c2858d9c4bc7c690d5b33587d2b9a33a77a1602027"
+        }
+      ],
+      "language": null,
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "pdf",
+        "confidence": 0.5,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:24.097Z"
+    },
+    {
+      "id": "32-234003",
+      "articleId": 234003,
+      "court": "Općinski sud u Tuzli",
+      "courtId": 32,
+      "entity": "FBiH",
+      "caseNumber": "32 0 St 487222 25 St",
+      "saleType": "nekretnine",
+      "title": "Rješenje o visini predujma za otvaranje stečajnog postupka „Crosslink Timber“ d.o.o. Gračanica",
+      "headline": "Stečaj \"Crosslink Timber\" d.o.o. Gračanica - poziv za predujam",
+      "itemDescription": null,
+      "itemTags": [],
+      "cadastral": null,
+      "location": {
+        "municipality": "Tuzla",
+        "settlement": null
+      },
+      "appraisedValue": null,
+      "startingPrice": null,
+      "deposit": {
+        "amount": 4000,
+        "currency": "BAM"
+      },
+      "auctionRound": "nepoznato",
+      "saleMethod": "nepoznato",
+      "saleDate": "2026-12-10",
+      "saleTime": null,
+      "auctionLocation": "Općinskog suda u Tuzli i javnog objavljivanja u Sl",
+      "viewingInfo": null,
+      "publishedDate": "2026-12-10",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/32/article/234003",
+      "documents": [
+        {
+          "id": 233931,
+          "name": "Rješenje",
+          "type": "PDF",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/233931",
+          "sha256": "bf15c3e703dc4acfdc438818d9af57dfad142f0b93afac7453a104c76e40fc96"
+        }
+      ],
+      "language": null,
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "pdf",
+        "confidence": 0.25,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:24.105Z"
+    },
+    {
+      "id": "32-233977",
+      "articleId": 233977,
+      "court": "Općinski sud u Tuzli",
+      "courtId": 32,
+      "entity": "FBiH",
+      "caseNumber": "32 0 Mals 501214 26 Mals",
+      "saleType": "ostalo",
+      "title": "Rješenje kojim se otvara stečajni postupak nad imovinom dužnika “K-M Prevozi“ d.o.o. Kalesija, Vukovije Gornje bb, Kalesija, broj predmeta - 32 0 St 501935 26 St",
+      "headline": "Otvaranje stečajnog postupka - K-M Prevozi d.o.o. Kalesija",
+      "itemDescription": "obaveza uplate iznosa od 13.166,05 KM; Rješenje UIO BiH br. 03/6-2/IV-18-3-UP/I-1862/24",
+      "itemTags": [
+        "laptop",
+        "telefon",
+        "teretno",
+        "zemljiste"
+      ],
+      "cadastral": null,
+      "location": {
+        "municipality": "Tuzla",
+        "settlement": null
+      },
+      "appraisedValue": {
+        "amount": 150347.78,
+        "currency": "BAM"
+      },
+      "startingPrice": null,
+      "deposit": null,
+      "auctionRound": "nepoznato",
+      "saleMethod": "nepoznato",
+      "saleDate": "2026-12-10",
+      "saleTime": "09:00",
+      "auctionLocation": "Općinskog suda u Tuzli, zemljišne knjige Općinskog suda u Kalesiji, te kod Službe za prostorno uređenje, geodetske i imovinsko-pravne poslove Općine Kales",
+      "viewingInfo": null,
+      "publishedDate": "2026-12-10",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/32/article/233977",
+      "documents": [
+        {
+          "id": 233871,
+          "name": "Rješenje",
+          "type": "PDF",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/233871",
+          "sha256": "2d1cf4b59c958a171f974a991a7a32a1bf2d01e80826c85cb3c0c1175530ae3c"
+        }
+      ],
+      "language": null,
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "pdf",
+        "confidence": 0.63,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:24.152Z"
+    },
+    {
+      "id": "65-234040",
+      "articleId": 234040,
+      "court": "Općinski sud u Sarajevu",
+      "courtId": 65,
+      "entity": "FBiH",
+      "caseNumber": "65 0 I 156397 23 I 2",
+      "saleType": "nekretnine",
+      "title": "Zaključak o prodaji nekretnine u predmetu 65 0 I 156397 23 I 2",
+      "headline": "Stan/zgrada 343 m², Koševo",
+      "itemDescription": "Suvlasnički dio 1/4 nekretnine, kućište i dvorište i stambena zgrada, k.č. 970/11, površine 343 m²",
+      "itemTags": [
+        "kuca",
+        "zemljiste"
+      ],
+      "cadastral": {
+        "kc": [
+          "970/11"
+        ],
+        "zkUlozak": [
+          "1896"
+        ],
+        "ko": [
+          "Koševo"
+        ]
+      },
+      "location": {
+        "municipality": "Sarajevo",
+        "settlement": "Koševo"
+      },
+      "appraisedValue": {
+        "amount": 104800,
+        "currency": "BAM"
+      },
+      "startingPrice": {
+        "amount": 34933.33,
+        "currency": "BAM"
+      },
+      "deposit": {
+        "amount": 10000,
+        "currency": "BAM"
+      },
+      "auctionRound": "drugo",
+      "saleMethod": "usmeno-javno-nadmetanje",
+      "saleDate": "2026-12-10",
+      "saleTime": "09:30",
+      "auctionLocation": "Općinski sud u Sarajevu, soba 402/IV",
+      "viewingInfo": null,
+      "publishedDate": "2026-12-10",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/65/article/234040",
+      "documents": [
+        {
+          "id": 233933,
+          "name": "65 0 I 156397 23 I 2 druga prodaja ",
+          "type": "PDF",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/233933",
+          "sha256": "81544f1c6d5087cdd499e75d37039a9496716bb10f04f3148a22833c5f626836"
+        }
+      ],
+      "language": null,
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "pdf",
+        "confidence": 1,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:24.499Z"
+    },
+    {
       "id": "42-208972",
       "articleId": 208972,
       "court": "Općinski sud u Zavidovićima",
@@ -5119,7 +5506,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.881Z"
+      "scrapedAt": "2026-12-10T20:37:24.101Z"
     },
     {
       "id": "32-232419",
@@ -5172,7 +5559,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.883Z"
+      "scrapedAt": "2026-12-10T20:37:24.102Z"
     },
     {
       "id": "46-208970",
@@ -5464,7 +5851,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.886Z"
+      "scrapedAt": "2026-12-10T20:37:24.110Z"
     },
     {
       "id": "42-222092",
@@ -6027,7 +6414,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.734Z"
+      "scrapedAt": "2026-12-10T20:37:23.973Z"
     },
     {
       "id": "42-199365",
@@ -6495,7 +6882,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.889Z"
+      "scrapedAt": "2026-12-10T20:37:24.107Z"
     },
     {
       "id": "42-199357",
@@ -6868,54 +7255,6 @@
       "scrapedAt": "2026-10-21T20:28:58.125Z"
     },
     {
-      "id": "32-226991",
-      "articleId": 226991,
-      "court": "Općinski sud u Tuzli",
-      "courtId": 32,
-      "entity": "FBiH",
-      "caseNumber": "32 0 St 493027 25 St",
-      "saleType": "nekretnine",
-      "title": "Rješenje kojim se pokreće se prethodni postupak radi utvrđivanja uslova za otvaranje stečajnog postupka nad imovinom privrednog društva „AREA vision“ d.o.o. Kalesija",
-      "headline": null,
-      "itemDescription": "obezbijediti imovinu dužnika [uklonjeno],; ima ovlaštenja da uđe u poslovne prostorije dužnik [uklonjeno],; utvrditi da li postoji razlog za otvaranje stečajnog postupka,; utvrditi da li se poslovanje stečajnog dužnika [uklonjeno]; uraditi kontrolu poslovanja stečajnog dužnika.; kada je podnosilac prijedloga za otvaranje stečajnog postupka stečaj",
-      "itemTags": [
-        "poslovni"
-      ],
-      "cadastral": null,
-      "location": {
-        "municipality": "Tuzla",
-        "settlement": null
-      },
-      "appraisedValue": null,
-      "startingPrice": null,
-      "deposit": null,
-      "auctionRound": "nepoznato",
-      "saleMethod": "nepoznato",
-      "saleDate": "2026-11-30",
-      "saleTime": null,
-      "auctionLocation": "Općinskog suda u Tuzli i na Internet stranici FIA-e, te se pozivaju povjerioci da privremenom stečajnom upravniku bez odlaganja dostave prijedlog mjera os",
-      "viewingInfo": "pregled blokiranih računa po prioritetima za period 18",
-      "publishedDate": "2026-11-30",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/32/article/226991",
-      "documents": [
-        {
-          "id": 226873,
-          "name": "Rješenje",
-          "type": "PDF",
-          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/226873",
-          "sha256": "6815fae14c5bd921b3e13547da2c431ff76b724c66035d447d083287e6674edd"
-        }
-      ],
-      "language": null,
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "pdf",
-        "confidence": 0.25,
-        "llm": true
-      },
-      "scrapedAt": "2026-12-09T18:43:55.892Z"
-    },
-    {
       "id": "32-226987",
       "articleId": 226987,
       "court": "Općinski sud u Tuzli",
@@ -6961,7 +7300,55 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.895Z"
+      "scrapedAt": "2026-12-10T20:37:24.112Z"
+    },
+    {
+      "id": "32-226991",
+      "articleId": 226991,
+      "court": "Općinski sud u Tuzli",
+      "courtId": 32,
+      "entity": "FBiH",
+      "caseNumber": "32 0 St 493027 25 St",
+      "saleType": "nekretnine",
+      "title": "Rješenje kojim se pokreće se prethodni postupak radi utvrđivanja uslova za otvaranje stečajnog postupka nad imovinom privrednog društva „AREA vision“ d.o.o. Kalesija",
+      "headline": null,
+      "itemDescription": "obezbijediti imovinu dužnika [uklonjeno],; ima ovlaštenja da uđe u poslovne prostorije dužnik [uklonjeno],; utvrditi da li postoji razlog za otvaranje stečajnog postupka,; utvrditi da li se poslovanje stečajnog dužnika [uklonjeno]; uraditi kontrolu poslovanja stečajnog dužnika.; kada je podnosilac prijedloga za otvaranje stečajnog postupka stečaj",
+      "itemTags": [
+        "poslovni"
+      ],
+      "cadastral": null,
+      "location": {
+        "municipality": "Tuzla",
+        "settlement": null
+      },
+      "appraisedValue": null,
+      "startingPrice": null,
+      "deposit": null,
+      "auctionRound": "nepoznato",
+      "saleMethod": "nepoznato",
+      "saleDate": "2026-11-30",
+      "saleTime": null,
+      "auctionLocation": "Općinskog suda u Tuzli i na Internet stranici FIA-e, te se pozivaju povjerioci da privremenom stečajnom upravniku bez odlaganja dostave prijedlog mjera os",
+      "viewingInfo": "pregled blokiranih računa po prioritetima za period 18",
+      "publishedDate": "2026-11-30",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/32/article/226991",
+      "documents": [
+        {
+          "id": 226873,
+          "name": "Rješenje",
+          "type": "PDF",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/226873",
+          "sha256": "6815fae14c5bd921b3e13547da2c431ff76b724c66035d447d083287e6674edd"
+        }
+      ],
+      "language": null,
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "pdf",
+        "confidence": 0.25,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:24.115Z"
     },
     {
       "id": "90-202746",
@@ -8051,7 +8438,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.896Z"
+      "scrapedAt": "2026-12-10T20:37:24.115Z"
     },
     {
       "id": "23-198767",
@@ -8235,7 +8622,7 @@
         "confidence": 0.5,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.857Z"
+      "scrapedAt": "2026-12-10T20:37:24.074Z"
     },
     {
       "id": "32-219221",
@@ -8302,7 +8689,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.897Z"
+      "scrapedAt": "2026-12-10T20:37:24.116Z"
     },
     {
       "id": "42-197906",
@@ -8952,7 +9339,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.901Z"
+      "scrapedAt": "2026-12-10T20:37:24.121Z"
     },
     {
       "id": "42-193987",
@@ -9436,7 +9823,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.727Z"
+      "scrapedAt": "2026-12-10T20:37:23.975Z"
     },
     {
       "id": "32-217748",
@@ -9484,7 +9871,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.900Z"
+      "scrapedAt": "2026-12-10T20:37:24.118Z"
     },
     {
       "id": "126-204822",
@@ -9545,7 +9932,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.375Z"
+      "scrapedAt": "2026-12-10T20:37:24.493Z"
     },
     {
       "id": "162-184764",
@@ -9730,7 +10117,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.904Z"
+      "scrapedAt": "2026-12-10T20:37:24.121Z"
     },
     {
       "id": "42-196056",
@@ -9885,7 +10272,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.908Z"
+      "scrapedAt": "2026-12-10T20:37:24.125Z"
     },
     {
       "id": "42-196059",
@@ -10539,7 +10926,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.911Z"
+      "scrapedAt": "2026-12-10T20:37:24.127Z"
     },
     {
       "id": "161-200141",
@@ -11397,7 +11784,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.149Z"
+      "scrapedAt": "2026-12-10T20:37:24.316Z"
     },
     {
       "id": "80-185304",
@@ -11634,7 +12021,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.735Z"
+      "scrapedAt": "2026-12-10T20:37:23.974Z"
     },
     {
       "id": "32-209660",
@@ -11669,7 +12056,7 @@
       "documents": [
         {
           "id": 209259,
-          "name": "Рјешење",
+          "name": "Rješenje",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/209259",
           "sha256": "0bb431ed010fabf2c25f3fdabbd85cb68cc106f6502294ecdcccff1c3591d37e"
@@ -11682,7 +12069,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.913Z"
+      "scrapedAt": "2026-12-10T20:37:24.130Z"
     },
     {
       "id": "42-194100",
@@ -12434,7 +12821,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.917Z"
+      "scrapedAt": "2026-12-10T20:37:24.132Z"
     },
     {
       "id": "42-180698",
@@ -12846,7 +13233,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.918Z"
+      "scrapedAt": "2026-12-10T20:37:24.133Z"
     },
     {
       "id": "90-179609",
@@ -13551,7 +13938,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.922Z"
+      "scrapedAt": "2026-12-10T20:37:24.137Z"
     },
     {
       "id": "162-175608",
@@ -13776,7 +14163,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.736Z"
+      "scrapedAt": "2026-12-10T20:37:23.976Z"
     },
     {
       "id": "68-200074",
@@ -14565,7 +14952,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.926Z"
+      "scrapedAt": "2026-12-10T20:37:24.140Z"
     },
     {
       "id": "32-198162",
@@ -14613,7 +15000,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.932Z"
+      "scrapedAt": "2026-12-10T20:37:24.144Z"
     },
     {
       "id": "94-175533",
@@ -14674,7 +15061,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.333Z"
+      "scrapedAt": "2026-12-10T20:37:24.462Z"
     },
     {
       "id": "80-170335",
@@ -14855,7 +15242,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.927Z"
+      "scrapedAt": "2026-12-10T20:37:24.141Z"
     },
     {
       "id": "80-185297",
@@ -15029,7 +15416,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.937Z"
+      "scrapedAt": "2026-12-10T20:37:24.145Z"
     },
     {
       "id": "32-195530",
@@ -15077,7 +15464,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.940Z"
+      "scrapedAt": "2026-12-10T20:37:24.147Z"
     },
     {
       "id": "23-168289",
@@ -15238,7 +15625,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.942Z"
+      "scrapedAt": "2026-12-10T20:37:24.154Z"
     },
     {
       "id": "32-166749",
@@ -15271,7 +15658,7 @@
       "documents": [
         {
           "id": 165627,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/165627",
           "sha256": "e2e609b024e037a496637c9c24b35b4a0702ac84792d8b9880f71f48fb118655"
@@ -15284,7 +15671,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.994Z"
+      "scrapedAt": "2026-12-10T20:37:24.195Z"
     },
     {
       "id": "32-172345",
@@ -16185,6 +16572,54 @@
       "scrapedAt": "2026-08-21T22:13:51.318Z"
     },
     {
+      "id": "32-191393",
+      "articleId": 191393,
+      "court": "Općinski sud u Tuzli",
+      "courtId": 32,
+      "entity": "FBiH",
+      "caseNumber": "32 0 St 500265 26 St",
+      "saleType": "nekretnine",
+      "title": "Rješenje o pokretanju prethodnog postupka radi utvrđivanja uslova za otvaranje stečajnog postupka nad imovinom dužnika “FTA“ d.o.o. Gračanica",
+      "headline": null,
+      "itemDescription": "Srebreničke brigade bb.",
+      "itemTags": [
+        "poslovni"
+      ],
+      "cadastral": null,
+      "location": {
+        "municipality": "Tuzla",
+        "settlement": null
+      },
+      "appraisedValue": null,
+      "startingPrice": null,
+      "deposit": null,
+      "auctionRound": "nepoznato",
+      "saleMethod": "nepoznato",
+      "saleDate": "2026-10-08",
+      "saleTime": null,
+      "auctionLocation": "Općinskog suda u Tuzli i na Internet stranici FIA-e te se pozivaju povjerioci da privremenom stečajnom upravniku bez odlaganja dostave prijedlog mjera osi",
+      "viewingInfo": null,
+      "publishedDate": "2026-10-09",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/32/article/191393",
+      "documents": [
+        {
+          "id": 190762,
+          "name": "Rješenje",
+          "type": "PDF",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/190762",
+          "sha256": "3bacaf53ad6ba14e513af56b84c5b6dde94104dd92c367d5a19fae1b20dcd3de"
+        }
+      ],
+      "language": null,
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "pdf",
+        "confidence": 0.25,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:24.157Z"
+    },
+    {
       "id": "32-191394",
       "articleId": 191394,
       "court": "Općinski sud u Tuzli",
@@ -16233,55 +16668,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.945Z"
-    },
-    {
-      "id": "32-191393",
-      "articleId": 191393,
-      "court": "Općinski sud u Tuzli",
-      "courtId": 32,
-      "entity": "FBiH",
-      "caseNumber": "32 0 St 500265 26 St",
-      "saleType": "nekretnine",
-      "title": "Rješenje o pokretanju prethodnog postupka radi utvrđivanja uslova za otvaranje stečajnog postupka nad imovinom dužnika “FTA“ d.o.o. Gračanica",
-      "headline": null,
-      "itemDescription": "Srebreničke brigade bb.",
-      "itemTags": [
-        "poslovni"
-      ],
-      "cadastral": null,
-      "location": {
-        "municipality": "Tuzla",
-        "settlement": null
-      },
-      "appraisedValue": null,
-      "startingPrice": null,
-      "deposit": null,
-      "auctionRound": "nepoznato",
-      "saleMethod": "nepoznato",
-      "saleDate": "2026-10-08",
-      "saleTime": null,
-      "auctionLocation": "Općinskog suda u Tuzli i na Internet stranici FIA-e te se pozivaju povjerioci da privremenom stečajnom upravniku bez odlaganja dostave prijedlog mjera osi",
-      "viewingInfo": null,
-      "publishedDate": "2026-10-09",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/32/article/191393",
-      "documents": [
-        {
-          "id": 190762,
-          "name": "Rješenje",
-          "type": "PDF",
-          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/190762",
-          "sha256": "3bacaf53ad6ba14e513af56b84c5b6dde94104dd92c367d5a19fae1b20dcd3de"
-        }
-      ],
-      "language": null,
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "pdf",
-        "confidence": 0.25,
-        "llm": true
-      },
-      "scrapedAt": "2026-12-09T18:43:55.949Z"
+      "scrapedAt": "2026-12-10T20:37:24.159Z"
     },
     {
       "id": "32-186205",
@@ -16341,7 +16728,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.950Z"
+      "scrapedAt": "2026-12-10T20:37:24.160Z"
     },
     {
       "id": "32-190984",
@@ -16394,7 +16781,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.955Z"
+      "scrapedAt": "2026-12-10T20:37:24.164Z"
     },
     {
       "id": "161-168478",
@@ -16797,7 +17184,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.000Z"
+      "scrapedAt": "2026-12-10T20:37:24.200Z"
     },
     {
       "id": "90-166960",
@@ -16887,7 +17274,7 @@
       "documents": [
         {
           "id": 162189,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/162189",
           "sha256": "eedd2b8d1083b9c2a980c630e03d9905d58002f25246afd7231c1d416701eaa2"
@@ -16900,7 +17287,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.057Z"
+      "scrapedAt": "2026-12-10T20:37:24.245Z"
     },
     {
       "id": "65-186231",
@@ -17322,7 +17709,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.954Z"
+      "scrapedAt": "2026-12-10T20:37:24.163Z"
     },
     {
       "id": "90-166553",
@@ -17914,7 +18301,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.978Z"
+      "scrapedAt": "2026-12-10T20:37:24.181Z"
     },
     {
       "id": "45-182200",
@@ -18504,7 +18891,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.958Z"
+      "scrapedAt": "2026-12-10T20:37:24.166Z"
     },
     {
       "id": "51-180150",
@@ -18700,7 +19087,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.959Z"
+      "scrapedAt": "2026-12-10T20:37:24.167Z"
     },
     {
       "id": "33-167628",
@@ -18922,7 +19309,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.961Z"
+      "scrapedAt": "2026-12-10T20:37:24.171Z"
     },
     {
       "id": "80-166596",
@@ -19170,7 +19557,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.738Z"
+      "scrapedAt": "2026-12-10T20:37:23.977Z"
     },
     {
       "id": "32-177006",
@@ -19280,7 +19667,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.964Z"
+      "scrapedAt": "2026-12-10T20:37:24.169Z"
     },
     {
       "id": "32-166457",
@@ -19326,7 +19713,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.003Z"
+      "scrapedAt": "2026-12-10T20:37:24.203Z"
     },
     {
       "id": "32-166468",
@@ -19372,7 +19759,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.010Z"
+      "scrapedAt": "2026-12-10T20:37:24.207Z"
     },
     {
       "id": "80-166107",
@@ -19616,7 +20003,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.967Z"
+      "scrapedAt": "2026-12-10T20:37:24.173Z"
     },
     {
       "id": "32-166640",
@@ -19662,7 +20049,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.002Z"
+      "scrapedAt": "2026-12-10T20:37:24.201Z"
     },
     {
       "id": "51-175535",
@@ -19903,7 +20290,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.973Z"
+      "scrapedAt": "2026-12-10T20:37:24.178Z"
     },
     {
       "id": "32-175662",
@@ -19952,7 +20339,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.975Z"
+      "scrapedAt": "2026-12-10T20:37:24.180Z"
     },
     {
       "id": "33-167147",
@@ -20281,7 +20668,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.970Z"
+      "scrapedAt": "2026-12-10T20:37:24.176Z"
     },
     {
       "id": "42-166449",
@@ -20524,7 +20911,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.976Z"
+      "scrapedAt": "2026-12-10T20:37:24.182Z"
     },
     {
       "id": "90-166458",
@@ -21436,7 +21823,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.981Z"
+      "scrapedAt": "2026-12-10T20:37:24.185Z"
     },
     {
       "id": "33-166851",
@@ -21589,7 +21976,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.989Z"
+      "scrapedAt": "2026-12-10T20:37:24.191Z"
     },
     {
       "id": "33-166689",
@@ -22399,7 +22786,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.985Z"
+      "scrapedAt": "2026-12-10T20:37:24.188Z"
     },
     {
       "id": "32-167276",
@@ -22499,7 +22886,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.992Z"
+      "scrapedAt": "2026-12-10T20:37:24.194Z"
     },
     {
       "id": "32-167274",
@@ -22548,7 +22935,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.996Z"
+      "scrapedAt": "2026-12-10T20:37:24.197Z"
     },
     {
       "id": "32-167247",
@@ -22632,7 +23019,7 @@
       "documents": [
         {
           "id": 160690,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/160690",
           "sha256": "73fe47b2d7fe0a69d5282760445220f7b99ec79cae97d077ed10f98e0cad576a"
@@ -22645,7 +23032,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.081Z"
+      "scrapedAt": "2026-12-10T20:37:24.266Z"
     },
     {
       "id": "33-166479",
@@ -23132,7 +23519,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.999Z"
+      "scrapedAt": "2026-12-10T20:37:24.199Z"
     },
     {
       "id": "58-166196",
@@ -23180,7 +23567,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.143Z"
+      "scrapedAt": "2026-12-10T20:37:24.312Z"
     },
     {
       "id": "42-165677",
@@ -25142,7 +25529,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.002Z"
+      "scrapedAt": "2026-12-10T20:37:24.202Z"
     },
     {
       "id": "164-166281",
@@ -25486,7 +25873,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.739Z"
+      "scrapedAt": "2026-12-10T20:37:23.978Z"
     },
     {
       "id": "42-165481",
@@ -25791,7 +26178,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.008Z"
+      "scrapedAt": "2026-12-10T20:37:24.206Z"
     },
     {
       "id": "32-166471",
@@ -26055,7 +26442,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.013Z"
+      "scrapedAt": "2026-12-10T20:37:24.209Z"
     },
     {
       "id": "42-165324",
@@ -26620,7 +27007,7 @@
       "documents": [
         {
           "id": 165023,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/165023",
           "sha256": "ca1a48330a3e39662d6d2673d417283e8579ebf99f8b24dcef77e60c745cae53"
@@ -26633,7 +27020,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.013Z"
+      "scrapedAt": "2026-12-10T20:37:24.210Z"
     },
     {
       "id": "161-164881",
@@ -27558,7 +27945,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.016Z"
+      "scrapedAt": "2026-12-10T20:37:24.212Z"
     },
     {
       "id": "42-164507",
@@ -27723,7 +28110,7 @@
         "confidence": 0.5,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.738Z"
+      "scrapedAt": "2026-12-10T20:37:23.979Z"
     },
     {
       "id": "32-165807",
@@ -28073,7 +28460,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.019Z"
+      "scrapedAt": "2026-12-10T20:37:24.214Z"
     },
     {
       "id": "32-164327",
@@ -28798,7 +29185,7 @@
       "documents": [
         {
           "id": 164084,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/164084",
           "sha256": "b1cf1bf43f7c541ae20c42cf8047062957c35128b7bb1b74c97e4a100c6a56a4"
@@ -28811,7 +29198,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.025Z"
+      "scrapedAt": "2026-12-10T20:37:24.219Z"
     },
     {
       "id": "58-164564",
@@ -29700,7 +30087,7 @@
       "documents": [
         {
           "id": 163782,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/163782",
           "sha256": "6f6dfffef1f3d58f683b216622ca1f5e5cdff8e753d2ff94b0215d5650664dc6"
@@ -29713,7 +30100,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.022Z"
+      "scrapedAt": "2026-12-10T20:37:24.217Z"
     },
     {
       "id": "46-164068",
@@ -30468,7 +30855,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.738Z"
+      "scrapedAt": "2026-12-10T20:37:23.979Z"
     },
     {
       "id": "161-163419",
@@ -30712,14 +31099,14 @@
       "documents": [
         {
           "id": 163382,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/163382",
           "sha256": "0916766ff66f96c5e7d645d802aefbaef4bb30a837d347f1c3b92eb079a6cab2"
         },
         {
           "id": 163384,
-          "name": "POSLJEDNJI Oglas o prodaji pravnog lica Koksare",
+          "name": "ПОСЉЕДЊИ Оглас о продаји правног лица Коксаре",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/163384",
           "sha256": null
@@ -30732,7 +31119,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.026Z"
+      "scrapedAt": "2026-12-10T20:37:24.220Z"
     },
     {
       "id": "42-162869",
@@ -31384,7 +31771,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.062Z"
+      "scrapedAt": "2026-12-10T20:37:24.248Z"
     },
     {
       "id": "32-164561",
@@ -31419,7 +31806,7 @@
       "documents": [
         {
           "id": 163179,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/163179",
           "sha256": "96416ab56d41c373d45801fb16e32e24757631e1e21c5a61e95d4586c75ea411"
@@ -31432,7 +31819,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.029Z"
+      "scrapedAt": "2026-12-10T20:37:24.223Z"
     },
     {
       "id": "32-164575",
@@ -31474,7 +31861,7 @@
       "documents": [
         {
           "id": 163192,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/163192",
           "sha256": "e7dd57228240e547e1dfbbf1c73fa414e4e4d67014187cecc620022e3b69dab5"
@@ -31487,7 +31874,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.034Z"
+      "scrapedAt": "2026-12-10T20:37:24.226Z"
     },
     {
       "id": "32-164568",
@@ -31523,7 +31910,7 @@
       "documents": [
         {
           "id": 163184,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/163184",
           "sha256": "051d74c526dbd69c5aeee6e2654a4547ad037496bb2ae2ff5264a71ed1405806"
@@ -31536,7 +31923,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.038Z"
+      "scrapedAt": "2026-12-10T20:37:24.229Z"
     },
     {
       "id": "32-164563",
@@ -31571,7 +31958,7 @@
       "documents": [
         {
           "id": 163180,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/163180",
           "sha256": "0159f979b22e11ae23d3243f3d528fa96742c0de1a189014719d5df0ff924319"
@@ -31584,7 +31971,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.041Z"
+      "scrapedAt": "2026-12-10T20:37:24.232Z"
     },
     {
       "id": "46-162763",
@@ -31800,7 +32187,7 @@
         "confidence": 0.38,
         "llm": false
       },
-      "scrapedAt": "2026-12-09T18:43:56.151Z"
+      "scrapedAt": "2026-12-10T20:37:24.318Z"
     },
     {
       "id": "55-161369",
@@ -31963,7 +32350,7 @@
       "documents": [
         {
           "id": 163028,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/163028",
           "sha256": "5c2fb12a532040c2824c66488f6e26dee80cbf3d12f2b0f174856dc32dfcb9ca"
@@ -31976,7 +32363,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.044Z"
+      "scrapedAt": "2026-12-10T20:37:24.234Z"
     },
     {
       "id": "42-162907",
@@ -32220,7 +32607,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.337Z"
+      "scrapedAt": "2026-12-10T20:37:24.464Z"
     },
     {
       "id": "46-163247",
@@ -32506,14 +32893,14 @@
       "documents": [
         {
           "id": 162958,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/162958",
           "sha256": "c61b838d0bede248358ec6d3433af5a7b102c203d36a23b04881638b06a7971a"
         },
         {
           "id": 162959,
-          "name": "Oglas",
+          "name": "Оглас",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/162959",
           "sha256": null
@@ -32526,7 +32913,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.045Z"
+      "scrapedAt": "2026-12-10T20:37:24.235Z"
     },
     {
       "id": "46-162768",
@@ -32831,7 +33218,7 @@
         "confidence": 0.25,
         "llm": false
       },
-      "scrapedAt": "2026-12-09T18:43:56.151Z"
+      "scrapedAt": "2026-12-10T20:37:24.318Z"
     },
     {
       "id": "46-162455",
@@ -33063,7 +33450,7 @@
       "documents": [
         {
           "id": 162725,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/162725",
           "sha256": "d28f1f66a2784e0dbfc742697acd60feca3206cd5e2c6eb671cba9472985ce49"
@@ -33076,7 +33463,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.048Z"
+      "scrapedAt": "2026-12-10T20:37:24.237Z"
     },
     {
       "id": "32-164169",
@@ -33112,7 +33499,7 @@
       "documents": [
         {
           "id": 162728,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/162728",
           "sha256": "a62b46a444744dfac0b52d0b4fda9e9d3d0af426488cb7c7d7ac5b079d92d02d"
@@ -33125,7 +33512,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.051Z"
+      "scrapedAt": "2026-12-10T20:37:24.240Z"
     },
     {
       "id": "46-162240",
@@ -33884,7 +34271,7 @@
       "documents": [
         {
           "id": 162470,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/162470",
           "sha256": "f0980055e5affaf70d556a12b1fc292df5128ad8ed74d921f33f890af720ee12"
@@ -33897,7 +34284,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.054Z"
+      "scrapedAt": "2026-12-10T20:37:24.242Z"
     },
     {
       "id": "43-163727",
@@ -33935,7 +34322,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.123Z"
+      "scrapedAt": "2026-12-10T20:37:24.296Z"
     },
     {
       "id": "42-162885",
@@ -34252,7 +34639,7 @@
       "documents": [
         {
           "id": 162289,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/162289",
           "sha256": "a9b073544988b5631d3ac9a02d7b5d0704fd8fbfd0bd6f878a5d000d01d78950"
@@ -34265,7 +34652,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.061Z"
+      "scrapedAt": "2026-12-10T20:37:24.248Z"
     },
     {
       "id": "43-155934",
@@ -35268,7 +35655,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.065Z"
+      "scrapedAt": "2026-12-10T20:37:24.251Z"
     },
     {
       "id": "32-163257",
@@ -35303,7 +35690,7 @@
       "documents": [
         {
           "id": 161769,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/161769",
           "sha256": "26e62ae106def9dd0c33eab945dcbce6fade0d1894d4749d99574a3ea0b459e9"
@@ -35316,7 +35703,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.068Z"
+      "scrapedAt": "2026-12-10T20:37:24.253Z"
     },
     {
       "id": "32-163104",
@@ -35352,21 +35739,21 @@
       "documents": [
         {
           "id": 161657,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/161657",
           "sha256": "783b47bb43da7d80720ad5bfce8165d5a84e8cc08f33ad047ae8fc2619b08e02"
         },
         {
           "id": 161658,
-          "name": "Oglas I",
+          "name": "Оглас И",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/161658",
           "sha256": null
         },
         {
           "id": 161659,
-          "name": "Oglas II",
+          "name": "Оглас ИИ",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/161659",
           "sha256": null
@@ -35379,7 +35766,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.069Z"
+      "scrapedAt": "2026-12-10T20:37:24.254Z"
     },
     {
       "id": "32-163106",
@@ -35414,7 +35801,7 @@
       "documents": [
         {
           "id": 161660,
-          "name": "Rješenje - 32 0 St 502793 26 St",
+          "name": "Рјешење - 32 0 Ст 502793 26 Ст",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/161660",
           "sha256": "c750141ed811ed92df3bebb42e7fc40effefd267a4e64a03318ee5ebc854824b"
@@ -35427,7 +35814,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.072Z"
+      "scrapedAt": "2026-12-10T20:37:24.256Z"
     },
     {
       "id": "42-161154",
@@ -36318,14 +36705,14 @@
       "documents": [
         {
           "id": 161207,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/161207",
           "sha256": "00631afc6332d19c93d82b1e8246d6baea89e611d172c7185269b2fb4c44f162"
         },
         {
           "id": 161208,
-          "name": "Podneska stečajnog upravnika",
+          "name": "Поднеска стечајног управника",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/161208",
           "sha256": null
@@ -36338,7 +36725,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.073Z"
+      "scrapedAt": "2026-12-10T20:37:24.257Z"
     },
     {
       "id": "126-160907",
@@ -36629,7 +37016,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.741Z"
+      "scrapedAt": "2026-12-10T20:37:23.980Z"
     },
     {
       "id": "32-162476",
@@ -36675,7 +37062,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.076Z"
+      "scrapedAt": "2026-12-10T20:37:24.259Z"
     },
     {
       "id": "32-162475",
@@ -36724,7 +37111,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.080Z"
+      "scrapedAt": "2026-12-10T20:37:24.262Z"
     },
     {
       "id": "161-160627",
@@ -37215,7 +37602,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.085Z"
+      "scrapedAt": "2026-12-10T20:37:24.265Z"
     },
     {
       "id": "42-160089",
@@ -37314,7 +37701,7 @@
       "documents": [
         {
           "id": 160699,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/160699",
           "sha256": "d5124363876fd6abef45146dd13ca16ec50e889a384c2db490c922584452ade9"
@@ -37327,7 +37714,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.090Z"
+      "scrapedAt": "2026-12-10T20:37:24.270Z"
     },
     {
       "id": "32-162178",
@@ -37375,7 +37762,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.094Z"
+      "scrapedAt": "2026-12-10T20:37:24.273Z"
     },
     {
       "id": "42-159998",
@@ -37573,7 +37960,7 @@
       "documents": [
         {
           "id": 158416,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/158416",
           "sha256": "fa0d530954bf0d7077f9e9e1cbb4e390207d97b3aed32a230a9591c06db2bab6"
@@ -37586,7 +37973,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.122Z"
+      "scrapedAt": "2026-12-10T20:37:24.295Z"
     },
     {
       "id": "42-161852",
@@ -38665,7 +39052,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.091Z"
+      "scrapedAt": "2026-12-10T20:37:24.271Z"
     },
     {
       "id": "32-161764",
@@ -38714,7 +39101,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.096Z"
+      "scrapedAt": "2026-12-10T20:37:24.275Z"
     },
     {
       "id": "42-159637",
@@ -38861,7 +39248,7 @@
       "documents": [
         {
           "id": 160131,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/160131",
           "sha256": "9576c4f44efc02d8e394a1766f10638c3c35bacc9e7820844a68f0dbba7b1746"
@@ -38874,7 +39261,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.104Z"
+      "scrapedAt": "2026-12-10T20:37:24.280Z"
     },
     {
       "id": "80-159116",
@@ -39739,7 +40126,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.127Z"
+      "scrapedAt": "2026-12-10T20:37:24.302Z"
     },
     {
       "id": "42-160114",
@@ -40062,7 +40449,7 @@
       "documents": [
         {
           "id": 159725,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/159725",
           "sha256": "9d7f7ceb13c8a6bc9d0ea436e600772a7cfecb072cdeaf942e875d2f80cedceb"
@@ -40075,7 +40462,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.100Z"
+      "scrapedAt": "2026-12-10T20:37:24.278Z"
     },
     {
       "id": "32-161253",
@@ -40110,7 +40497,7 @@
       "documents": [
         {
           "id": 159696,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/159696",
           "sha256": "b22e6f65140b05171ca94703b5a82bae645c61e0e3db6a59bea1f2c94bbd3a1d"
@@ -40123,7 +40510,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.108Z"
+      "scrapedAt": "2026-12-10T20:37:24.284Z"
     },
     {
       "id": "46-160035",
@@ -40352,7 +40739,7 @@
       "documents": [
         {
           "id": 159381,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/159381",
           "sha256": null
@@ -40365,7 +40752,7 @@
         "confidence": 0,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.100Z"
+      "scrapedAt": "2026-12-10T20:37:24.278Z"
     },
     {
       "id": "42-159111",
@@ -40900,7 +41287,7 @@
       "documents": [
         {
           "id": 159070,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/159070",
           "sha256": null
@@ -40913,7 +41300,7 @@
         "confidence": 0,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.104Z"
+      "scrapedAt": "2026-12-10T20:37:24.281Z"
     },
     {
       "id": "32-160849",
@@ -40948,7 +41335,7 @@
       "documents": [
         {
           "id": 159165,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/159165",
           "sha256": "9ee70793f3edf19c04a1565789f1bdf26ab474fba52dbea60175330c6593d3fd"
@@ -40961,7 +41348,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.111Z"
+      "scrapedAt": "2026-12-10T20:37:24.286Z"
     },
     {
       "id": "164-160776",
@@ -41208,7 +41595,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.373Z"
+      "scrapedAt": "2026-12-10T20:37:24.493Z"
     },
     {
       "id": "42-158963",
@@ -41443,7 +41830,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.378Z"
+      "scrapedAt": "2026-12-10T20:37:24.494Z"
     },
     {
       "id": "55-160086",
@@ -41925,7 +42312,7 @@
         "confidence": 0.63,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.741Z"
+      "scrapedAt": "2026-12-10T20:37:23.979Z"
     },
     {
       "id": "80-158039",
@@ -42360,7 +42747,7 @@
       "documents": [
         {
           "id": 158522,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/158522",
           "sha256": "656043ee502a73a8c73d2024e49284f52e3304b92b0ba27dc5336929ee2ef09f"
@@ -42373,7 +42760,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.114Z"
+      "scrapedAt": "2026-12-10T20:37:24.288Z"
     },
     {
       "id": "65-158345",
@@ -42411,7 +42798,7 @@
         "confidence": 0.38,
         "llm": false
       },
-      "scrapedAt": "2026-12-09T18:43:56.151Z"
+      "scrapedAt": "2026-12-10T20:37:24.318Z"
     },
     {
       "id": "65-157927",
@@ -42517,7 +42904,7 @@
       "documents": [
         {
           "id": 158478,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/158478",
           "sha256": "0b6a94051c445db8e9f096d24bd80e5489e1e3d9795f603e5b59333c6dd8cf4c"
@@ -42530,7 +42917,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.118Z"
+      "scrapedAt": "2026-12-10T20:37:24.291Z"
     },
     {
       "id": "94-158479",
@@ -42591,7 +42978,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.339Z"
+      "scrapedAt": "2026-12-10T20:37:24.467Z"
     },
     {
       "id": "42-158448",
@@ -42783,7 +43170,7 @@
       "documents": [
         {
           "id": 158419,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/158419",
           "sha256": "f2430178333ba437b53791aa76e5b13ae803f1de9a10b47b04d1ec65c1b2639b"
@@ -42796,7 +43183,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.121Z"
+      "scrapedAt": "2026-12-10T20:37:24.294Z"
     },
     {
       "id": "32-160067",
@@ -43126,7 +43513,7 @@
       "documents": [
         {
           "id": 157991,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/157991",
           "sha256": "3916bdce027cf9ccd058bfa3c313169369d72eb98fd027e5f93ac7316c37a912"
@@ -43139,7 +43526,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.126Z"
+      "scrapedAt": "2026-12-10T20:37:24.299Z"
     },
     {
       "id": "65-157390",
@@ -43325,7 +43712,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.160Z"
+      "scrapedAt": "2026-12-10T20:37:24.324Z"
     },
     {
       "id": "32-159540",
@@ -43609,7 +43996,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.123Z"
+      "scrapedAt": "2026-12-10T20:37:24.296Z"
     },
     {
       "id": "32-158947",
@@ -43859,7 +44246,7 @@
       "documents": [
         {
           "id": 157517,
-          "name": "Rješenje",
+          "name": "Рјешење",
           "type": "PDF",
           "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/157517",
           "sha256": "247e34ec46b3ba5414c802c5ed1daad01710ba45a65b3b89668838b89e2b8898"
@@ -43872,7 +44259,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.131Z"
+      "scrapedAt": "2026-12-10T20:37:24.301Z"
     },
     {
       "id": "32-157414",
@@ -44486,60 +44873,6 @@
       "scrapedAt": "2026-08-21T22:13:52.233Z"
     },
     {
-      "id": "32-158250",
-      "articleId": 158250,
-      "court": "Općinski sud u Tuzli",
-      "courtId": 32,
-      "entity": "FBiH",
-      "caseNumber": "32 0 St 494441 25 St/1",
-      "saleType": "vozila",
-      "title": "Javni oglas o prodaji imovine stečajnog dužnika Koksara d.o.o. Lukavac u stečaju metodom javnog prikupljanja ponuda",
-      "headline": "Putnički automobili ŠKODA i TOYOTA",
-      "itemDescription": "Putnički automobil ŠKODA Octavia 2,0 D 2020., Putnički automobil TOYOTA CAMRY 2,5 Benzin/Električni 2020., Putnički automobil TOYOTA CAMRY 2,5 Benzin/Električni 2019.",
-      "itemTags": [
-        "putnicko"
-      ],
-      "cadastral": null,
-      "location": {
-        "municipality": "Lukavac",
-        "settlement": null
-      },
-      "appraisedValue": {
-        "amount": 263449.52,
-        "currency": "BAM"
-      },
-      "startingPrice": {
-        "amount": 263449.52,
-        "currency": "BAM"
-      },
-      "deposit": null,
-      "auctionRound": "nepoznato",
-      "saleMethod": "prikupljanje-ponuda",
-      "saleDate": "2026-01-23",
-      "saleTime": "11:00",
-      "auctionLocation": "Upravna zgrada \"Koksara\" d.o.o. u stečaju, Željeznička broj 1, 75300 Lukavac",
-      "viewingInfo": "razgledati na lokaciji nekretnina uz raniji dogovor sa stečajnim upravnikom",
-      "publishedDate": "2026-01-16",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/32/article/158250",
-      "documents": [
-        {
-          "id": 156426,
-          "name": "Javni oglas o prodaji imovine metodom javnog  prikupljanja ponuda",
-          "type": "PDF",
-          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/156426",
-          "sha256": "1546e568d309745a3addd45cfe1034c80c88abab38f3222834d83107fa69bf6d"
-        }
-      ],
-      "language": null,
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "pdf",
-        "confidence": 0.75,
-        "llm": true
-      },
-      "scrapedAt": "2026-08-21T22:13:51.557Z"
-    },
-    {
       "id": "65-156517",
       "articleId": 156517,
       "court": "Općinski sud u Sarajevu",
@@ -44608,6 +44941,60 @@
       "scrapedAt": "2026-08-21T22:13:52.205Z"
     },
     {
+      "id": "32-158250",
+      "articleId": 158250,
+      "court": "Općinski sud u Tuzli",
+      "courtId": 32,
+      "entity": "FBiH",
+      "caseNumber": "32 0 St 494441 25 St/1",
+      "saleType": "vozila",
+      "title": "Javni oglas o prodaji imovine stečajnog dužnika Koksara d.o.o. Lukavac u stečaju metodom javnog prikupljanja ponuda",
+      "headline": "Putnički automobili ŠKODA i TOYOTA",
+      "itemDescription": "Putnički automobil ŠKODA Octavia 2,0 D 2020., Putnički automobil TOYOTA CAMRY 2,5 Benzin/Električni 2020., Putnički automobil TOYOTA CAMRY 2,5 Benzin/Električni 2019.",
+      "itemTags": [
+        "putnicko"
+      ],
+      "cadastral": null,
+      "location": {
+        "municipality": "Lukavac",
+        "settlement": null
+      },
+      "appraisedValue": {
+        "amount": 263449.52,
+        "currency": "BAM"
+      },
+      "startingPrice": {
+        "amount": 263449.52,
+        "currency": "BAM"
+      },
+      "deposit": null,
+      "auctionRound": "nepoznato",
+      "saleMethod": "prikupljanje-ponuda",
+      "saleDate": "2026-01-23",
+      "saleTime": "11:00",
+      "auctionLocation": "Upravna zgrada \"Koksara\" d.o.o. u stečaju, Željeznička broj 1, 75300 Lukavac",
+      "viewingInfo": "razgledati na lokaciji nekretnina uz raniji dogovor sa stečajnim upravnikom",
+      "publishedDate": "2026-01-16",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/32/article/158250",
+      "documents": [
+        {
+          "id": 156426,
+          "name": "Javni oglas o prodaji imovine metodom javnog  prikupljanja ponuda",
+          "type": "PDF",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/156426",
+          "sha256": "1546e568d309745a3addd45cfe1034c80c88abab38f3222834d83107fa69bf6d"
+        }
+      ],
+      "language": null,
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "pdf",
+        "confidence": 0.75,
+        "llm": true
+      },
+      "scrapedAt": "2026-08-21T22:13:51.557Z"
+    },
+    {
       "id": "46-156745",
       "articleId": 156745,
       "court": "Općinski sud u Bugojnu",
@@ -44665,54 +45052,6 @@
         "llm": true
       },
       "scrapedAt": "2026-08-21T22:13:49.908Z"
-    },
-    {
-      "id": "32-158090",
-      "articleId": 158090,
-      "court": "Općinski sud u Tuzli",
-      "courtId": 32,
-      "entity": "FBiH",
-      "caseNumber": "32 0 St 494441 25 St",
-      "saleType": "ostalo",
-      "title": "Treći javni poziv za preuzimanje u zakup imovine stečajnog dužnika KOKSARA d.o.o. Lukavac u stečaju",
-      "headline": "Zakup imovine Koksara d.o.o. Lukavac",
-      "itemDescription": "Cjelokupna imovina u krugu Koksara d.o.o. Lukavac, uključujući AMK fabriku, za održavanje poslovanja.",
-      "itemTags": [
-        "poslovni"
-      ],
-      "cadastral": null,
-      "location": {
-        "municipality": "Lukavac",
-        "settlement": null
-      },
-      "appraisedValue": null,
-      "startingPrice": null,
-      "deposit": null,
-      "auctionRound": "trece",
-      "saleMethod": "prikupljanje-ponuda",
-      "saleDate": "2026-01-22",
-      "saleTime": "12:00",
-      "auctionLocation": "Općinskog suda u Tuzli",
-      "viewingInfo": null,
-      "publishedDate": "2026-01-13",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/32/article/158090",
-      "documents": [
-        {
-          "id": 156285,
-          "name": "Javni poziv",
-          "type": "PDF",
-          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/156285",
-          "sha256": "5118d045af2ebec388e61384ccc86c2d33657944e2d4507b14faf6f0466e8f5a"
-        }
-      ],
-      "language": null,
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "pdf",
-        "confidence": 0.63,
-        "llm": true
-      },
-      "scrapedAt": "2026-08-21T22:13:51.565Z"
     },
     {
       "id": "94-156677",
@@ -44773,7 +45112,55 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.342Z"
+      "scrapedAt": "2026-12-10T20:37:24.469Z"
+    },
+    {
+      "id": "32-158090",
+      "articleId": 158090,
+      "court": "Općinski sud u Tuzli",
+      "courtId": 32,
+      "entity": "FBiH",
+      "caseNumber": "32 0 St 494441 25 St",
+      "saleType": "ostalo",
+      "title": "Treći javni poziv za preuzimanje u zakup imovine stečajnog dužnika KOKSARA d.o.o. Lukavac u stečaju",
+      "headline": "Zakup imovine Koksara d.o.o. Lukavac",
+      "itemDescription": "Cjelokupna imovina u krugu Koksara d.o.o. Lukavac, uključujući AMK fabriku, za održavanje poslovanja.",
+      "itemTags": [
+        "poslovni"
+      ],
+      "cadastral": null,
+      "location": {
+        "municipality": "Lukavac",
+        "settlement": null
+      },
+      "appraisedValue": null,
+      "startingPrice": null,
+      "deposit": null,
+      "auctionRound": "trece",
+      "saleMethod": "prikupljanje-ponuda",
+      "saleDate": "2026-01-22",
+      "saleTime": "12:00",
+      "auctionLocation": "Općinskog suda u Tuzli",
+      "viewingInfo": null,
+      "publishedDate": "2026-01-13",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/32/article/158090",
+      "documents": [
+        {
+          "id": 156285,
+          "name": "Javni poziv",
+          "type": "PDF",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/156285",
+          "sha256": "5118d045af2ebec388e61384ccc86c2d33657944e2d4507b14faf6f0466e8f5a"
+        }
+      ],
+      "language": null,
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "pdf",
+        "confidence": 0.63,
+        "llm": true
+      },
+      "scrapedAt": "2026-08-21T22:13:51.565Z"
     },
     {
       "id": "80-157468",
@@ -47069,7 +47456,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.348Z"
+      "scrapedAt": "2026-12-10T20:37:24.474Z"
     },
     {
       "id": "36-155708",
@@ -47895,7 +48282,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.345Z"
+      "scrapedAt": "2026-12-10T20:37:24.472Z"
     },
     {
       "id": "32-156044",
@@ -48928,7 +49315,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.351Z"
+      "scrapedAt": "2026-12-10T20:37:24.477Z"
     },
     {
       "id": "32-155638",
@@ -50634,7 +51021,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.140Z"
+      "scrapedAt": "2026-12-10T20:37:24.309Z"
     },
     {
       "id": "32-154918",
@@ -50982,7 +51369,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.354Z"
+      "scrapedAt": "2026-12-10T20:37:24.479Z"
     },
     {
       "id": "94-153259",
@@ -51043,7 +51430,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.356Z"
+      "scrapedAt": "2026-12-10T20:37:24.481Z"
     },
     {
       "id": "80-152540",
@@ -51812,7 +52199,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.379Z"
+      "scrapedAt": "2026-12-10T20:37:24.497Z"
     },
     {
       "id": "32-154423",
@@ -51911,7 +52298,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.154Z"
+      "scrapedAt": "2026-12-10T20:37:24.320Z"
     },
     {
       "id": "164-153136",
@@ -52961,7 +53348,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.740Z"
+      "scrapedAt": "2026-12-10T20:37:23.980Z"
     },
     {
       "id": "32-153780",
@@ -54911,7 +55298,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.747Z"
+      "scrapedAt": "2026-12-10T20:37:23.982Z"
     },
     {
       "id": "126-151417",
@@ -55140,7 +55527,7 @@
         "confidence": 0.63,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.742Z"
+      "scrapedAt": "2026-12-10T20:37:23.981Z"
     },
     {
       "id": "32-152796",
@@ -56899,7 +57286,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.153Z"
+      "scrapedAt": "2026-12-10T20:37:24.317Z"
     },
     {
       "id": "80-149069",
@@ -58142,7 +58529,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.746Z"
+      "scrapedAt": "2026-12-10T20:37:23.986Z"
     },
     {
       "id": "32-151632",
@@ -59496,7 +59883,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.360Z"
+      "scrapedAt": "2026-12-10T20:37:24.484Z"
     },
     {
       "id": "32-150992",
@@ -60572,7 +60959,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.363Z"
+      "scrapedAt": "2026-12-10T20:37:24.486Z"
     },
     {
       "id": "94-149054",
@@ -60631,7 +61018,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.366Z"
+      "scrapedAt": "2026-12-10T20:37:24.488Z"
     },
     {
       "id": "126-149478",
@@ -62293,7 +62680,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.155Z"
+      "scrapedAt": "2026-12-10T20:37:24.321Z"
     },
     {
       "id": "32-149521",
@@ -62884,7 +63271,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.150Z"
+      "scrapedAt": "2026-12-10T20:37:24.318Z"
     },
     {
       "id": "32-149268",
@@ -63711,7 +64098,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.370Z"
+      "scrapedAt": "2026-12-10T20:37:24.490Z"
     },
     {
       "id": "43-147260",
@@ -65016,7 +65403,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.749Z"
+      "scrapedAt": "2026-12-10T20:37:23.982Z"
     },
     {
       "id": "89-147639",
@@ -65061,7 +65448,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.157Z"
+      "scrapedAt": "2026-12-10T20:37:24.322Z"
     },
     {
       "id": "32-144870",
@@ -68180,7 +68567,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.372Z"
+      "scrapedAt": "2026-12-10T20:37:24.491Z"
     },
     {
       "id": "32-147355",
@@ -80201,58 +80588,6 @@
       "scrapedAt": "2026-08-21T22:13:50.216Z"
     },
     {
-      "id": "68-141662",
-      "articleId": 141662,
-      "court": "Općinski sud u Livnu",
-      "courtId": 68,
-      "entity": "FBiH",
-      "caseNumber": "68 0 Ps 033974 19 Ip 1",
-      "saleType": "vozila",
-      "title": "Zaključak o prodaji pokretnine 68 0 Ps 033974 19 Ip",
-      "headline": "Šumski traktor i kamion s autodizalicom",
-      "itemDescription": "Šumski zglobni traktor, marke TIMBERJACK, tip 380, 1988. godište; Kamion s autodizalicom – Šticar, marke DAYMLERCHRYSLER, tip Actros, 2000. godište, AUTODIZALICA/ kran EPSILON",
-      "itemTags": [
-        "traktor",
-        "teretno"
-      ],
-      "cadastral": null,
-      "location": {
-        "municipality": "Livno",
-        "settlement": null
-      },
-      "appraisedValue": {
-        "amount": 122000,
-        "currency": "BAM"
-      },
-      "startingPrice": null,
-      "deposit": null,
-      "auctionRound": "drugo",
-      "saleMethod": "usmeno-javno-nadmetanje",
-      "saleDate": "2024-11-29",
-      "saleTime": "09:30",
-      "auctionLocation": "Općinski sud u Livnu, soba broj 115",
-      "viewingInfo": null,
-      "publishedDate": "2024-11-13",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/68/article/141662",
-      "documents": [
-        {
-          "id": 137146,
-          "name": "68 0 Пс 033974 19 Ип",
-          "type": "PDF",
-          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/137146",
-          "sha256": "3c4124ef1139c8b97fcdd777396b025686fe8157dca9b6e0e0d083a5bf912625"
-        }
-      ],
-      "language": null,
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "pdf",
-        "confidence": 0.88,
-        "llm": true
-      },
-      "scrapedAt": "2026-08-21T22:13:52.735Z"
-    },
-    {
       "id": "65-141143",
       "articleId": 141143,
       "court": "Općinski sud u Sarajevu",
@@ -80308,6 +80643,58 @@
         "llm": true
       },
       "scrapedAt": "2026-08-21T22:13:52.604Z"
+    },
+    {
+      "id": "68-141662",
+      "articleId": 141662,
+      "court": "Općinski sud u Livnu",
+      "courtId": 68,
+      "entity": "FBiH",
+      "caseNumber": "68 0 Ps 033974 19 Ip 1",
+      "saleType": "vozila",
+      "title": "Zaključak o prodaji pokretnine 68 0 Ps 033974 19 Ip",
+      "headline": "Šumski traktor i kamion s autodizalicom",
+      "itemDescription": "Šumski zglobni traktor, marke TIMBERJACK, tip 380, 1988. godište; Kamion s autodizalicom – Šticar, marke DAYMLERCHRYSLER, tip Actros, 2000. godište, AUTODIZALICA/ kran EPSILON",
+      "itemTags": [
+        "traktor",
+        "teretno"
+      ],
+      "cadastral": null,
+      "location": {
+        "municipality": "Livno",
+        "settlement": null
+      },
+      "appraisedValue": {
+        "amount": 122000,
+        "currency": "BAM"
+      },
+      "startingPrice": null,
+      "deposit": null,
+      "auctionRound": "drugo",
+      "saleMethod": "usmeno-javno-nadmetanje",
+      "saleDate": "2024-11-29",
+      "saleTime": "09:30",
+      "auctionLocation": "Općinski sud u Livnu, soba broj 115",
+      "viewingInfo": null,
+      "publishedDate": "2024-11-13",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/68/article/141662",
+      "documents": [
+        {
+          "id": 137146,
+          "name": "68 0 Пс 033974 19 Ип",
+          "type": "PDF",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/137146",
+          "sha256": "3c4124ef1139c8b97fcdd777396b025686fe8157dca9b6e0e0d083a5bf912625"
+        }
+      ],
+      "language": null,
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "pdf",
+        "confidence": 0.88,
+        "llm": true
+      },
+      "scrapedAt": "2026-08-21T22:13:52.735Z"
     },
     {
       "id": "32-142117",
@@ -81715,6 +82102,63 @@
       "scrapedAt": "2026-08-21T22:13:50.235Z"
     },
     {
+      "id": "65-140011",
+      "articleId": 140011,
+      "court": "Općinski sud u Sarajevu",
+      "courtId": 65,
+      "entity": "FBiH",
+      "caseNumber": "65 0 I 1026756 23 I",
+      "saleType": "vozila",
+      "title": "Zaključak o prodaji motornog vozila u predmetu 65 0 I 1026756 23 I",
+      "headline": "Putničko vozilo Mercedes-benz CLK",
+      "itemDescription": "Putničko vozilo marke Mercedes - benz ,model CLK,, godina proizvodnje 2002. godine, reg.br. K64 – J – 564.",
+      "itemTags": [
+        "putnicko"
+      ],
+      "cadastral": null,
+      "location": {
+        "municipality": "Sarajevo",
+        "settlement": null
+      },
+      "appraisedValue": {
+        "amount": 15000,
+        "currency": "BAM"
+      },
+      "startingPrice": {
+        "amount": 7500,
+        "currency": "BAM"
+      },
+      "deposit": {
+        "amount": 1500,
+        "currency": "BAM"
+      },
+      "auctionRound": "prvo",
+      "saleMethod": "neposredna-pogodba",
+      "saleDate": "2024-11-15",
+      "saleTime": "09:00",
+      "auctionLocation": "Ul. Šenoina br. 1 - Zgrada Općinskog suda Sarajevo, soba br. 454/IV",
+      "viewingInfo": "razgledanja stvari, uz prisustvo sudskog izvršitelja",
+      "publishedDate": "2024-10-08",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/65/article/140011",
+      "documents": [
+        {
+          "id": 135262,
+          "name": "65 0 I 1026756 23 I prva prodaja",
+          "type": "PDF",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/135262",
+          "sha256": "f29e43e832914ac86ca4830a05ce81922513dba509b9cfcfaa40fddcc41afe22"
+        }
+      ],
+      "language": null,
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "pdf",
+        "confidence": 1,
+        "llm": true
+      },
+      "scrapedAt": "2026-08-21T22:13:52.444Z"
+    },
+    {
       "id": "65-141672",
       "articleId": 141672,
       "court": "Općinski sud u Sarajevu",
@@ -81780,63 +82224,6 @@
         "llm": true
       },
       "scrapedAt": "2026-08-21T22:13:52.359Z"
-    },
-    {
-      "id": "65-140011",
-      "articleId": 140011,
-      "court": "Općinski sud u Sarajevu",
-      "courtId": 65,
-      "entity": "FBiH",
-      "caseNumber": "65 0 I 1026756 23 I",
-      "saleType": "vozila",
-      "title": "Zaključak o prodaji motornog vozila u predmetu 65 0 I 1026756 23 I",
-      "headline": "Putničko vozilo Mercedes-benz CLK",
-      "itemDescription": "Putničko vozilo marke Mercedes - benz ,model CLK,, godina proizvodnje 2002. godine, reg.br. K64 – J – 564.",
-      "itemTags": [
-        "putnicko"
-      ],
-      "cadastral": null,
-      "location": {
-        "municipality": "Sarajevo",
-        "settlement": null
-      },
-      "appraisedValue": {
-        "amount": 15000,
-        "currency": "BAM"
-      },
-      "startingPrice": {
-        "amount": 7500,
-        "currency": "BAM"
-      },
-      "deposit": {
-        "amount": 1500,
-        "currency": "BAM"
-      },
-      "auctionRound": "prvo",
-      "saleMethod": "neposredna-pogodba",
-      "saleDate": "2024-11-15",
-      "saleTime": "09:00",
-      "auctionLocation": "Ul. Šenoina br. 1 - Zgrada Općinskog suda Sarajevo, soba br. 454/IV",
-      "viewingInfo": "razgledanja stvari, uz prisustvo sudskog izvršitelja",
-      "publishedDate": "2024-10-08",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/65/article/140011",
-      "documents": [
-        {
-          "id": 135262,
-          "name": "65 0 I 1026756 23 I prva prodaja",
-          "type": "PDF",
-          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/135262",
-          "sha256": "f29e43e832914ac86ca4830a05ce81922513dba509b9cfcfaa40fddcc41afe22"
-        }
-      ],
-      "language": null,
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "pdf",
-        "confidence": 1,
-        "llm": true
-      },
-      "scrapedAt": "2026-08-21T22:13:52.444Z"
     },
     {
       "id": "32-141639",
@@ -82186,7 +82573,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.151Z"
+      "scrapedAt": "2026-12-10T20:37:24.318Z"
     },
     {
       "id": "126-139892",
@@ -82471,7 +82858,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.144Z"
+      "scrapedAt": "2026-12-10T20:37:24.312Z"
     },
     {
       "id": "126-139732",
@@ -83160,7 +83547,7 @@
         "confidence": 0.13,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.152Z"
+      "scrapedAt": "2026-12-10T20:37:24.319Z"
     },
     {
       "id": "126-140362",
@@ -83578,7 +83965,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.372Z"
+      "scrapedAt": "2026-12-10T20:37:24.491Z"
     },
     {
       "id": "32-140878",
@@ -84762,7 +85149,7 @@
         "confidence": 0.5,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.748Z"
+      "scrapedAt": "2026-12-10T20:37:23.983Z"
     },
     {
       "id": "65-139023",
@@ -84973,7 +85360,7 @@
         "confidence": 0.5,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.747Z"
+      "scrapedAt": "2026-12-10T20:37:23.986Z"
     },
     {
       "id": "126-139019",
@@ -85011,7 +85398,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.749Z"
+      "scrapedAt": "2026-12-10T20:37:23.987Z"
     },
     {
       "id": "65-138750",
@@ -89218,7 +89605,7 @@
         "confidence": 0.5,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.750Z"
+      "scrapedAt": "2026-12-10T20:37:23.987Z"
     },
     {
       "id": "65-138333",
@@ -89453,7 +89840,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.749Z"
+      "scrapedAt": "2026-12-10T20:37:23.989Z"
     },
     {
       "id": "32-138319",
@@ -91374,7 +91761,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.751Z"
+      "scrapedAt": "2026-12-10T20:37:23.988Z"
     },
     {
       "id": "32-137324",
@@ -96045,7 +96432,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.752Z"
+      "scrapedAt": "2026-12-10T20:37:23.988Z"
     },
     {
       "id": "65-134280",
@@ -99337,7 +99724,7 @@
         "confidence": 0.63,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.751Z"
+      "scrapedAt": "2026-12-10T20:37:23.989Z"
     },
     {
       "id": "32-134034",
@@ -100656,7 +101043,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.145Z"
+      "scrapedAt": "2026-12-10T20:37:24.313Z"
     },
     {
       "id": "65-132450",
@@ -102782,7 +103169,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.753Z"
+      "scrapedAt": "2026-12-10T20:37:23.993Z"
     },
     {
       "id": "51-132934",
@@ -102830,7 +103217,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.146Z"
+      "scrapedAt": "2026-12-10T20:37:24.313Z"
     },
     {
       "id": "65-133046",
@@ -103071,62 +103458,6 @@
       "scrapedAt": "2026-08-16T22:04:16.328Z"
     },
     {
-      "id": "68-132988",
-      "articleId": 132988,
-      "court": "Općinski sud u Livnu",
-      "courtId": 68,
-      "entity": "FBiH",
-      "caseNumber": "68 0 P 032792 23 I 2",
-      "saleType": "ostalo",
-      "title": "Zaključak o prodaji pokretnine 68 0 P 032792 23 I 2",
-      "headline": "Računala, printeri, monitori",
-      "itemDescription": "POLTER, HP Designjet 111, PRINTER, CANON IX-6850, Računalo sa LCD displejem Philips, LCD displej IBM Vision",
-      "itemTags": [
-        "racunar",
-        "printer",
-        "monitor"
-      ],
-      "cadastral": null,
-      "location": {
-        "municipality": "Livno",
-        "settlement": null
-      },
-      "appraisedValue": {
-        "amount": 4050,
-        "currency": "BAM"
-      },
-      "startingPrice": {
-        "amount": 2025,
-        "currency": "BAM"
-      },
-      "deposit": null,
-      "auctionRound": "drugo",
-      "saleMethod": "usmeno-javno-nadmetanje",
-      "saleDate": "2024-02-23",
-      "saleTime": "13:30",
-      "auctionLocation": "Općinski sud u Livnu, soba broj 115",
-      "viewingInfo": null,
-      "publishedDate": "2024-02-01",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/68/article/132988",
-      "documents": [
-        {
-          "id": 126584,
-          "name": "68 0 П 032792 23 И 2 ",
-          "type": "PDF",
-          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/126584",
-          "sha256": "bd9db1bb9d51f0e772e458ce546117d665624dac04abe9b6f3c22e3f0ab988a7"
-        }
-      ],
-      "language": null,
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "pdf",
-        "confidence": 0.88,
-        "llm": true
-      },
-      "scrapedAt": "2026-08-21T22:13:52.754Z"
-    },
-    {
       "id": "65-131551",
       "articleId": 131551,
       "court": "Općinski sud u Sarajevu",
@@ -103182,6 +103513,62 @@
         "llm": true
       },
       "scrapedAt": "2026-08-21T22:13:52.646Z"
+    },
+    {
+      "id": "68-132988",
+      "articleId": 132988,
+      "court": "Općinski sud u Livnu",
+      "courtId": 68,
+      "entity": "FBiH",
+      "caseNumber": "68 0 P 032792 23 I 2",
+      "saleType": "ostalo",
+      "title": "Zaključak o prodaji pokretnine 68 0 P 032792 23 I 2",
+      "headline": "Računala, printeri, monitori",
+      "itemDescription": "POLTER, HP Designjet 111, PRINTER, CANON IX-6850, Računalo sa LCD displejem Philips, LCD displej IBM Vision",
+      "itemTags": [
+        "racunar",
+        "printer",
+        "monitor"
+      ],
+      "cadastral": null,
+      "location": {
+        "municipality": "Livno",
+        "settlement": null
+      },
+      "appraisedValue": {
+        "amount": 4050,
+        "currency": "BAM"
+      },
+      "startingPrice": {
+        "amount": 2025,
+        "currency": "BAM"
+      },
+      "deposit": null,
+      "auctionRound": "drugo",
+      "saleMethod": "usmeno-javno-nadmetanje",
+      "saleDate": "2024-02-23",
+      "saleTime": "13:30",
+      "auctionLocation": "Općinski sud u Livnu, soba broj 115",
+      "viewingInfo": null,
+      "publishedDate": "2024-02-01",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/68/article/132988",
+      "documents": [
+        {
+          "id": 126584,
+          "name": "68 0 П 032792 23 И 2 ",
+          "type": "PDF",
+          "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/126584",
+          "sha256": "bd9db1bb9d51f0e772e458ce546117d665624dac04abe9b6f3c22e3f0ab988a7"
+        }
+      ],
+      "language": null,
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "pdf",
+        "confidence": 0.88,
+        "llm": true
+      },
+      "scrapedAt": "2026-08-21T22:13:52.754Z"
     },
     {
       "id": "32-132783",
@@ -111234,7 +111621,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.757Z"
+      "scrapedAt": "2026-12-10T20:37:23.992Z"
     },
     {
       "id": "90-128246",
@@ -111294,7 +111681,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.761Z"
+      "scrapedAt": "2026-12-10T20:37:23.996Z"
     },
     {
       "id": "32-129620",
@@ -114180,7 +114567,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.764Z"
+      "scrapedAt": "2026-12-10T20:37:23.998Z"
     },
     {
       "id": "65-126865",
@@ -114503,7 +114890,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.768Z"
+      "scrapedAt": "2026-12-10T20:37:24.001Z"
     },
     {
       "id": "65-126399",
@@ -115455,7 +115842,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.162Z"
+      "scrapedAt": "2026-12-10T20:37:24.326Z"
     },
     {
       "id": "65-126565",
@@ -122181,7 +122568,7 @@
         "confidence": 0.5,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.768Z"
+      "scrapedAt": "2026-12-10T20:37:24.003Z"
     },
     {
       "id": "80-120700",
@@ -127340,7 +127727,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.166Z"
+      "scrapedAt": "2026-12-10T20:37:24.329Z"
     },
     {
       "id": "90-122726",
@@ -127405,7 +127792,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.171Z"
+      "scrapedAt": "2026-12-10T20:37:24.333Z"
     },
     {
       "id": "32-123813",
@@ -130682,7 +131069,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.769Z"
+      "scrapedAt": "2026-12-10T20:37:24.002Z"
     },
     {
       "id": "32-122886",
@@ -132165,7 +132552,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.770Z"
+      "scrapedAt": "2026-12-10T20:37:24.001Z"
     },
     {
       "id": "126-121068",
@@ -134039,7 +134426,7 @@
         "confidence": 0.5,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.770Z"
+      "scrapedAt": "2026-12-10T20:37:24.004Z"
     },
     {
       "id": "126-119743",
@@ -136042,7 +136429,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.771Z"
+      "scrapedAt": "2026-12-10T20:37:24.003Z"
     },
     {
       "id": "32-119457",
@@ -136993,7 +137380,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.771Z"
+      "scrapedAt": "2026-12-10T20:37:24.004Z"
     },
     {
       "id": "126-118063",
@@ -138188,7 +138575,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.175Z"
+      "scrapedAt": "2026-12-10T20:37:24.337Z"
     },
     {
       "id": "126-117277",
@@ -139056,7 +139443,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.772Z"
+      "scrapedAt": "2026-12-10T20:37:24.007Z"
     },
     {
       "id": "32-117798",
@@ -139508,7 +139895,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.774Z"
+      "scrapedAt": "2026-12-10T20:37:24.007Z"
     },
     {
       "id": "32-117323",
@@ -140388,7 +140775,7 @@
         "confidence": 0.75,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.775Z"
+      "scrapedAt": "2026-12-10T20:37:24.005Z"
     },
     {
       "id": "32-116035",
@@ -141187,7 +141574,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.776Z"
+      "scrapedAt": "2026-12-10T20:37:24.009Z"
     },
     {
       "id": "32-116792",
@@ -142851,7 +143238,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.777Z"
+      "scrapedAt": "2026-12-10T20:37:24.008Z"
     },
     {
       "id": "32-116322",
@@ -143024,7 +143411,7 @@
         "confidence": 0.5,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.777Z"
+      "scrapedAt": "2026-12-10T20:37:24.008Z"
     },
     {
       "id": "32-112465",
@@ -143895,7 +144282,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.777Z"
+      "scrapedAt": "2026-12-10T20:37:24.016Z"
     },
     {
       "id": "32-113615",
@@ -144407,7 +144794,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.783Z"
+      "scrapedAt": "2026-12-10T20:37:24.011Z"
     },
     {
       "id": "80-114907",
@@ -147378,7 +147765,64 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.782Z"
+      "scrapedAt": "2026-12-10T20:37:24.016Z"
+    },
+    {
+      "id": "90-112914",
+      "articleId": 112914,
+      "court": "Osnovni sud Brčko distrikta BiH",
+      "courtId": 90,
+      "entity": "BD",
+      "caseNumber": "96 0 I 120083 18 I",
+      "saleType": "nekretnine",
+      "title": "Prva prodaja nekretnina - 07.07.2022. godine u predmetu 96 0 I 120083 18 I",
+      "headline": "Kuća 177 m², dvorište i voćnjak, Bijela",
+      "itemDescription": "Kuća 177 m², dvorište 500 m², voćnjak 148 m², parcela 950/3, z.k. uložak 755 k.o. Bijela",
+      "itemTags": [
+        "kuca",
+        "zemljiste"
+      ],
+      "cadastral": {
+        "kc": [
+          "950/3"
+        ],
+        "zkUlozak": [
+          "755"
+        ],
+        "ko": [
+          "Bijela"
+        ]
+      },
+      "location": {
+        "municipality": "Brčko",
+        "settlement": "Bijela"
+      },
+      "appraisedValue": {
+        "amount": 113643.15,
+        "currency": "BAM"
+      },
+      "startingPrice": {
+        "amount": 56821.57,
+        "currency": "BAM"
+      },
+      "deposit": null,
+      "auctionRound": "prvo",
+      "saleMethod": "usmeno-javno-nadmetanje",
+      "saleDate": "2022-07-07",
+      "saleTime": "12:30",
+      "auctionLocation": "Osnovni sud Brčko distrikt BiH, sudnica broj 16",
+      "viewingInfo": null,
+      "publishedDate": "2022-05-17",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/112914",
+      "documents": [],
+      "language": "B",
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "inline",
+        "confidence": 0.88,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:24.019Z"
     },
     {
       "id": "90-112916",
@@ -147436,64 +147880,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.789Z"
-    },
-    {
-      "id": "90-112914",
-      "articleId": 112914,
-      "court": "Osnovni sud Brčko distrikta BiH",
-      "courtId": 90,
-      "entity": "BD",
-      "caseNumber": "96 0 I 120083 18 I",
-      "saleType": "nekretnine",
-      "title": "Prva prodaja nekretnina - 07.07.2022. godine u predmetu 96 0 I 120083 18 I",
-      "headline": "Kuća 177 m², dvorište i voćnjak, Bijela",
-      "itemDescription": "Kuća 177 m², dvorište 500 m², voćnjak 148 m², parcela 950/3, z.k. uložak 755 k.o. Bijela",
-      "itemTags": [
-        "kuca",
-        "zemljiste"
-      ],
-      "cadastral": {
-        "kc": [
-          "950/3"
-        ],
-        "zkUlozak": [
-          "755"
-        ],
-        "ko": [
-          "Bijela"
-        ]
-      },
-      "location": {
-        "municipality": "Brčko",
-        "settlement": "Bijela"
-      },
-      "appraisedValue": {
-        "amount": 113643.15,
-        "currency": "BAM"
-      },
-      "startingPrice": {
-        "amount": 56821.57,
-        "currency": "BAM"
-      },
-      "deposit": null,
-      "auctionRound": "prvo",
-      "saleMethod": "usmeno-javno-nadmetanje",
-      "saleDate": "2022-07-07",
-      "saleTime": "12:30",
-      "auctionLocation": "Osnovni sud Brčko distrikt BiH, sudnica broj 16",
-      "viewingInfo": null,
-      "publishedDate": "2022-05-17",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/112914",
-      "documents": [],
-      "language": "B",
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "inline",
-        "confidence": 0.88,
-        "llm": true
-      },
-      "scrapedAt": "2026-12-09T18:43:55.794Z"
+      "scrapedAt": "2026-12-10T20:37:24.022Z"
     },
     {
       "id": "90-112915",
@@ -147549,7 +147936,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.798Z"
+      "scrapedAt": "2026-12-10T20:37:24.025Z"
     },
     {
       "id": "80-113541",
@@ -147791,7 +148178,7 @@
         "confidence": 0.5,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.794Z"
+      "scrapedAt": "2026-12-10T20:37:24.026Z"
     },
     {
       "id": "80-113381",
@@ -148385,7 +148772,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.799Z"
+      "scrapedAt": "2026-12-10T20:37:24.026Z"
     },
     {
       "id": "90-112837",
@@ -148444,7 +148831,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.807Z"
+      "scrapedAt": "2026-12-10T20:37:24.029Z"
     },
     {
       "id": "32-114214",
@@ -149106,67 +149493,6 @@
       "scrapedAt": "2026-08-21T22:13:50.749Z"
     },
     {
-      "id": "90-112833",
-      "articleId": 112833,
-      "court": "Osnovni sud Brčko distrikta BiH",
-      "courtId": 90,
-      "entity": "BD",
-      "caseNumber": "96 0 I 136698 21 I",
-      "saleType": "nekretnine",
-      "title": "Prva prodaja nekretnina - 23.06.2022. godine u predmetu 96 0 I 136698 21 I",
-      "headline": "Zemljište 1.000 m², Grbavica, Brčko",
-      "itemDescription": "Dvorište 500 m², njiva 5. klase 407 m², stambena zgrada 1 površine 93 m², k.č. 4531/2 Grbavica",
-      "itemTags": [
-        "zemljiste",
-        "kuca",
-        "poljoprivredna"
-      ],
-      "cadastral": {
-        "kc": [
-          "4531/2"
-        ],
-        "zkUlozak": [
-          "5613"
-        ],
-        "ko": [
-          "Brčko 4"
-        ]
-      },
-      "location": {
-        "municipality": "Brčko",
-        "settlement": "Brčko"
-      },
-      "appraisedValue": {
-        "amount": 19530,
-        "currency": "BAM"
-      },
-      "startingPrice": {
-        "amount": 9765,
-        "currency": "BAM"
-      },
-      "deposit": {
-        "amount": 1953,
-        "currency": "BAM"
-      },
-      "auctionRound": "prvo",
-      "saleMethod": "usmeno-javno-nadmetanje",
-      "saleDate": "2022-06-23",
-      "saleTime": "12:30",
-      "auctionLocation": "Osnovni sud Brčko distrikta BiH, sudnica broj 16",
-      "viewingInfo": null,
-      "publishedDate": "2022-05-16",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/112833",
-      "documents": [],
-      "language": "B",
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "inline",
-        "confidence": 1,
-        "llm": true
-      },
-      "scrapedAt": "2026-12-09T18:43:55.803Z"
-    },
-    {
       "id": "90-112840",
       "articleId": 112840,
       "court": "Osnovni sud Brčko distrikta BiH",
@@ -149228,7 +149554,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.812Z"
+      "scrapedAt": "2026-12-10T20:37:24.033Z"
     },
     {
       "id": "90-112713",
@@ -149287,7 +149613,68 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.814Z"
+      "scrapedAt": "2026-12-10T20:37:24.035Z"
+    },
+    {
+      "id": "90-112833",
+      "articleId": 112833,
+      "court": "Osnovni sud Brčko distrikta BiH",
+      "courtId": 90,
+      "entity": "BD",
+      "caseNumber": "96 0 I 136698 21 I",
+      "saleType": "nekretnine",
+      "title": "Prva prodaja nekretnina - 23.06.2022. godine u predmetu 96 0 I 136698 21 I",
+      "headline": "Zemljište 1.000 m², Grbavica, Brčko",
+      "itemDescription": "Dvorište 500 m², njiva 5. klase 407 m², stambena zgrada 1 površine 93 m², k.č. 4531/2 Grbavica",
+      "itemTags": [
+        "zemljiste",
+        "kuca",
+        "poljoprivredna"
+      ],
+      "cadastral": {
+        "kc": [
+          "4531/2"
+        ],
+        "zkUlozak": [
+          "5613"
+        ],
+        "ko": [
+          "Brčko 4"
+        ]
+      },
+      "location": {
+        "municipality": "Brčko",
+        "settlement": "Brčko"
+      },
+      "appraisedValue": {
+        "amount": 19530,
+        "currency": "BAM"
+      },
+      "startingPrice": {
+        "amount": 9765,
+        "currency": "BAM"
+      },
+      "deposit": {
+        "amount": 1953,
+        "currency": "BAM"
+      },
+      "auctionRound": "prvo",
+      "saleMethod": "usmeno-javno-nadmetanje",
+      "saleDate": "2022-06-23",
+      "saleTime": "12:30",
+      "auctionLocation": "Osnovni sud Brčko distrikta BiH, sudnica broj 16",
+      "viewingInfo": null,
+      "publishedDate": "2022-05-16",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/112833",
+      "documents": [],
+      "language": "B",
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "inline",
+        "confidence": 1,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:24.038Z"
     },
     {
       "id": "90-112839",
@@ -149346,7 +149733,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.818Z"
+      "scrapedAt": "2026-12-10T20:37:24.041Z"
     },
     {
       "id": "90-112707",
@@ -149404,7 +149791,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.826Z"
+      "scrapedAt": "2026-12-10T20:37:24.044Z"
     },
     {
       "id": "32-114013",
@@ -149708,6 +150095,72 @@
       "scrapedAt": "2026-08-16T22:04:16.948Z"
     },
     {
+      "id": "90-112951",
+      "articleId": 112951,
+      "court": "Osnovni sud Brčko distrikta BiH",
+      "courtId": 90,
+      "entity": "BD",
+      "caseNumber": "96 0 I 137043 21 I",
+      "saleType": "nekretnine",
+      "title": "Druga prodaja nekretnina - 20.06.2022. godine u predmetu 96 0 I 137043 21 I",
+      "headline": "Zemljište i stambena zgrada, Gorice i Boće",
+      "itemDescription": "Udio 1/1 u parceli 629/2 (dvorište, njiva, stambena zgrada 59 m²) k.o. Gorice; udio 1/12 u nekretninama u k.o. Boće (njive, šuma, voćnjak)",
+      "itemTags": [
+        "zemljiste",
+        "kuca",
+        "drvo"
+      ],
+      "cadastral": {
+        "kc": [
+          "629/2",
+          "619",
+          "673",
+          "1123",
+          "1167/2",
+          "1196",
+          "1202"
+        ],
+        "zkUlozak": [
+          "430",
+          "209"
+        ],
+        "ko": [
+          "Gorice",
+          "Boće"
+        ]
+      },
+      "location": {
+        "municipality": "Brčko",
+        "settlement": "Gorice"
+      },
+      "appraisedValue": {
+        "amount": 22497.96,
+        "currency": "BAM"
+      },
+      "startingPrice": {
+        "amount": 7499.32,
+        "currency": "BAM"
+      },
+      "deposit": null,
+      "auctionRound": "drugo",
+      "saleMethod": "usmeno-javno-nadmetanje",
+      "saleDate": "2022-06-20",
+      "saleTime": "08:30",
+      "auctionLocation": "Osnovni sud Brčko distrikta BiH, sudnica broj 5",
+      "viewingInfo": null,
+      "publishedDate": "2022-05-17",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/112951",
+      "documents": [],
+      "language": "B",
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "inline",
+        "confidence": 0.88,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:24.045Z"
+    },
+    {
       "id": "90-112950",
       "articleId": 112950,
       "court": "Osnovni sud Brčko distrikta BiH",
@@ -149781,73 +150234,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.823Z"
-    },
-    {
-      "id": "90-112951",
-      "articleId": 112951,
-      "court": "Osnovni sud Brčko distrikta BiH",
-      "courtId": 90,
-      "entity": "BD",
-      "caseNumber": "96 0 I 137043 21 I",
-      "saleType": "nekretnine",
-      "title": "Druga prodaja nekretnina - 20.06.2022. godine u predmetu 96 0 I 137043 21 I",
-      "headline": "Zemljište i stambena zgrada, Gorice i Boće",
-      "itemDescription": "Udio 1/1 u parceli 629/2 (dvorište, njiva, stambena zgrada 59 m²) k.o. Gorice; udio 1/12 u nekretninama u k.o. Boće (njive, šuma, voćnjak)",
-      "itemTags": [
-        "zemljiste",
-        "kuca",
-        "drvo"
-      ],
-      "cadastral": {
-        "kc": [
-          "629/2",
-          "619",
-          "673",
-          "1123",
-          "1167/2",
-          "1196",
-          "1202"
-        ],
-        "zkUlozak": [
-          "430",
-          "209"
-        ],
-        "ko": [
-          "Gorice",
-          "Boće"
-        ]
-      },
-      "location": {
-        "municipality": "Brčko",
-        "settlement": "Gorice"
-      },
-      "appraisedValue": {
-        "amount": 22497.96,
-        "currency": "BAM"
-      },
-      "startingPrice": {
-        "amount": 7499.32,
-        "currency": "BAM"
-      },
-      "deposit": null,
-      "auctionRound": "drugo",
-      "saleMethod": "usmeno-javno-nadmetanje",
-      "saleDate": "2022-06-20",
-      "saleTime": "08:30",
-      "auctionLocation": "Osnovni sud Brčko distrikta BiH, sudnica broj 5",
-      "viewingInfo": null,
-      "publishedDate": "2022-05-17",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/112951",
-      "documents": [],
-      "language": "B",
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "inline",
-        "confidence": 0.88,
-        "llm": true
-      },
-      "scrapedAt": "2026-12-09T18:43:55.828Z"
+      "scrapedAt": "2026-12-10T20:37:24.052Z"
     },
     {
       "id": "80-112822",
@@ -149939,6 +150326,64 @@
       "scrapedAt": "2026-08-21T22:13:50.778Z"
     },
     {
+      "id": "90-112918",
+      "articleId": 112918,
+      "court": "Osnovni sud Brčko distrikta BiH",
+      "courtId": 90,
+      "entity": "BD",
+      "caseNumber": "96 0 I 133054 21 I 2",
+      "saleType": "nekretnine",
+      "title": "Prva prodaja nekretnina - 16.06.2022. godine u predmetu 96 0 I 133054 21 I 2",
+      "headline": "Nekretnina 964 m², Brčko (okućnica, gradilišta, dvorište)",
+      "itemDescription": "Okućnica parcela broj 169PG sa gradilištima i dvorištem, ukupne površine 964 m², pravo građenja u korist trećeg",
+      "itemTags": [
+        "zemljiste",
+        "kuca"
+      ],
+      "cadastral": {
+        "kc": [
+          "169"
+        ],
+        "zkUlozak": [
+          "442",
+          "3859"
+        ],
+        "ko": [
+          "Brčko 3"
+        ]
+      },
+      "location": {
+        "municipality": "Brčko",
+        "settlement": "Brčko"
+      },
+      "appraisedValue": {
+        "amount": 48041.09,
+        "currency": "BAM"
+      },
+      "startingPrice": {
+        "amount": 16013.69,
+        "currency": "BAM"
+      },
+      "deposit": null,
+      "auctionRound": "prvo",
+      "saleMethod": "usmeno-javno-nadmetanje",
+      "saleDate": "2022-06-16",
+      "saleTime": "10:15",
+      "auctionLocation": "Osnovni sud Brčko distrikta BiH, sudnica broj 5",
+      "viewingInfo": null,
+      "publishedDate": "2022-05-17",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/112918",
+      "documents": [],
+      "language": "B",
+      "extraction": {
+        "pipelineVersion": "3.3.8",
+        "source": "inline",
+        "confidence": 0.88,
+        "llm": true
+      },
+      "scrapedAt": "2026-12-10T20:37:24.047Z"
+    },
+    {
       "id": "90-112924",
       "articleId": 112924,
       "court": "Osnovni sud Brčko distrikta BiH",
@@ -149997,65 +150442,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.834Z"
-    },
-    {
-      "id": "90-112918",
-      "articleId": 112918,
-      "court": "Osnovni sud Brčko distrikta BiH",
-      "courtId": 90,
-      "entity": "BD",
-      "caseNumber": "96 0 I 133054 21 I 2",
-      "saleType": "nekretnine",
-      "title": "Prva prodaja nekretnina - 16.06.2022. godine u predmetu 96 0 I 133054 21 I 2",
-      "headline": "Nekretnina 964 m², Brčko (okućnica, gradilišta, dvorište)",
-      "itemDescription": "Okućnica parcela broj 169PG sa gradilištima i dvorištem, ukupne površine 964 m², pravo građenja u korist trećeg",
-      "itemTags": [
-        "zemljiste",
-        "kuca"
-      ],
-      "cadastral": {
-        "kc": [
-          "169"
-        ],
-        "zkUlozak": [
-          "442",
-          "3859"
-        ],
-        "ko": [
-          "Brčko 3"
-        ]
-      },
-      "location": {
-        "municipality": "Brčko",
-        "settlement": "Brčko"
-      },
-      "appraisedValue": {
-        "amount": 48041.09,
-        "currency": "BAM"
-      },
-      "startingPrice": {
-        "amount": 16013.69,
-        "currency": "BAM"
-      },
-      "deposit": null,
-      "auctionRound": "prvo",
-      "saleMethod": "usmeno-javno-nadmetanje",
-      "saleDate": "2022-06-16",
-      "saleTime": "10:15",
-      "auctionLocation": "Osnovni sud Brčko distrikta BiH, sudnica broj 5",
-      "viewingInfo": null,
-      "publishedDate": "2022-05-17",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/112918",
-      "documents": [],
-      "language": "B",
-      "extraction": {
-        "pipelineVersion": "3.3.8",
-        "source": "inline",
-        "confidence": 0.88,
-        "llm": true
-      },
-      "scrapedAt": "2026-12-09T18:43:55.836Z"
+      "scrapedAt": "2026-12-10T20:37:24.049Z"
     },
     {
       "id": "32-123190",
@@ -150357,7 +150744,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.832Z"
+      "scrapedAt": "2026-12-10T20:37:24.059Z"
     },
     {
       "id": "90-112903",
@@ -150415,7 +150802,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.844Z"
+      "scrapedAt": "2026-12-10T20:37:24.062Z"
     },
     {
       "id": "126-112701",
@@ -152181,7 +152568,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.849Z"
+      "scrapedAt": "2026-12-10T20:37:24.056Z"
     },
     {
       "id": "32-113235",
@@ -152349,7 +152736,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.840Z"
+      "scrapedAt": "2026-12-10T20:37:24.069Z"
     },
     {
       "id": "80-112321",
@@ -152990,7 +153377,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.875Z"
+      "scrapedAt": "2026-12-10T20:37:24.065Z"
     },
     {
       "id": "32-112931",
@@ -153592,7 +153979,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.870Z"
+      "scrapedAt": "2026-12-10T20:37:24.084Z"
     },
     {
       "id": "126-112148",
@@ -155886,7 +156273,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.852Z"
+      "scrapedAt": "2026-12-10T20:37:24.066Z"
     },
     {
       "id": "126-110871",
@@ -159263,7 +159650,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.179Z"
+      "scrapedAt": "2026-12-10T20:37:24.340Z"
     },
     {
       "id": "179-108820",
@@ -159546,7 +159933,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.851Z"
+      "scrapedAt": "2026-12-10T20:37:24.087Z"
     },
     {
       "id": "46-108782",
@@ -161180,7 +161567,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.864Z"
+      "scrapedAt": "2026-12-10T20:37:24.080Z"
     },
     {
       "id": "32-107959",
@@ -161280,7 +161667,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.871Z"
+      "scrapedAt": "2026-12-10T20:37:24.085Z"
     },
     {
       "id": "32-107853",
@@ -161392,7 +161779,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.866Z"
+      "scrapedAt": "2026-12-10T20:37:24.081Z"
     },
     {
       "id": "36-106339",
@@ -161454,7 +161841,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.868Z"
+      "scrapedAt": "2026-12-10T20:37:24.083Z"
     },
     {
       "id": "32-107824",
@@ -162474,7 +162861,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.936Z"
+      "scrapedAt": "2026-12-10T20:37:24.090Z"
     },
     {
       "id": "32-107295",
@@ -163154,7 +163541,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.182Z"
+      "scrapedAt": "2026-12-10T20:37:24.342Z"
     },
     {
       "id": "32-106674",
@@ -163555,7 +163942,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.186Z"
+      "scrapedAt": "2026-12-10T20:37:24.345Z"
     },
     {
       "id": "32-104287",
@@ -163918,7 +164305,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.128Z"
+      "scrapedAt": "2026-12-10T20:37:24.301Z"
     },
     {
       "id": "90-103999",
@@ -163977,7 +164364,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.190Z"
+      "scrapedAt": "2026-12-10T20:37:24.348Z"
     },
     {
       "id": "32-105289",
@@ -164747,7 +165134,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.194Z"
+      "scrapedAt": "2026-12-10T20:37:24.352Z"
     },
     {
       "id": "32-104077",
@@ -164861,7 +165248,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.197Z"
+      "scrapedAt": "2026-12-10T20:37:24.355Z"
     },
     {
       "id": "43-102353",
@@ -165145,7 +165532,7 @@
         "confidence": 0.63,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.860Z"
+      "scrapedAt": "2026-12-10T20:37:24.076Z"
     },
     {
       "id": "43-100834",
@@ -165851,7 +166238,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.199Z"
+      "scrapedAt": "2026-12-10T20:37:24.356Z"
     },
     {
       "id": "39-100948",
@@ -166122,7 +166509,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.371Z"
+      "scrapedAt": "2026-12-10T20:37:24.319Z"
     },
     {
       "id": "39-100943",
@@ -166840,7 +167227,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.132Z"
+      "scrapedAt": "2026-12-10T20:37:24.303Z"
     },
     {
       "id": "39-99318",
@@ -170265,7 +170652,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.203Z"
+      "scrapedAt": "2026-12-10T20:37:24.359Z"
     },
     {
       "id": "128-93595",
@@ -170388,7 +170775,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.206Z"
+      "scrapedAt": "2026-12-10T20:37:24.362Z"
     },
     {
       "id": "90-92214",
@@ -170449,7 +170836,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.213Z"
+      "scrapedAt": "2026-12-10T20:37:24.367Z"
     },
     {
       "id": "90-92282",
@@ -170506,7 +170893,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.209Z"
+      "scrapedAt": "2026-12-10T20:37:24.364Z"
     },
     {
       "id": "44-91399",
@@ -170768,7 +171155,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.224Z"
+      "scrapedAt": "2026-12-10T20:37:24.376Z"
     },
     {
       "id": "56-89864",
@@ -170837,7 +171224,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.135Z"
+      "scrapedAt": "2026-12-10T20:37:24.305Z"
     },
     {
       "id": "90-89779",
@@ -170897,7 +171284,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.216Z"
+      "scrapedAt": "2026-12-10T20:37:24.370Z"
     },
     {
       "id": "56-89809",
@@ -170956,7 +171343,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.136Z"
+      "scrapedAt": "2026-12-10T20:37:24.306Z"
     },
     {
       "id": "90-89261",
@@ -171017,7 +171404,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.220Z"
+      "scrapedAt": "2026-12-10T20:37:24.373Z"
     },
     {
       "id": "90-87260",
@@ -171076,7 +171463,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.226Z"
+      "scrapedAt": "2026-12-10T20:37:24.377Z"
     },
     {
       "id": "90-87261",
@@ -171130,7 +171517,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.228Z"
+      "scrapedAt": "2026-12-10T20:37:24.379Z"
     },
     {
       "id": "43-84575",
@@ -171261,7 +171648,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.234Z"
+      "scrapedAt": "2026-12-10T20:37:24.384Z"
     },
     {
       "id": "90-82561",
@@ -171358,7 +171745,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.232Z"
+      "scrapedAt": "2026-12-10T20:37:24.382Z"
     },
     {
       "id": "90-82370",
@@ -171417,7 +171804,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.236Z"
+      "scrapedAt": "2026-12-10T20:37:24.385Z"
     },
     {
       "id": "90-81892",
@@ -171487,7 +171874,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.241Z"
+      "scrapedAt": "2026-12-10T20:37:24.389Z"
     },
     {
       "id": "128-81863",
@@ -171585,7 +171972,7 @@
         "confidence": 0.75,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:55.862Z"
+      "scrapedAt": "2026-12-10T20:37:24.078Z"
     },
     {
       "id": "90-81339",
@@ -171647,7 +172034,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.243Z"
+      "scrapedAt": "2026-12-10T20:37:24.391Z"
     },
     {
       "id": "56-78568",
@@ -171693,7 +172080,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.148Z"
+      "scrapedAt": "2026-12-10T20:37:24.314Z"
     },
     {
       "id": "56-78416",
@@ -171739,7 +172126,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.149Z"
+      "scrapedAt": "2026-12-10T20:37:24.315Z"
     },
     {
       "id": "90-80758",
@@ -171803,7 +172190,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.246Z"
+      "scrapedAt": "2026-12-10T20:37:24.393Z"
     },
     {
       "id": "90-80708",
@@ -171861,7 +172248,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.248Z"
+      "scrapedAt": "2026-12-10T20:37:24.395Z"
     },
     {
       "id": "56-78413",
@@ -171907,7 +172294,7 @@
         "confidence": 0.25,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.141Z"
+      "scrapedAt": "2026-12-10T20:37:24.310Z"
     },
     {
       "id": "43-79693",
@@ -172099,7 +172486,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.255Z"
+      "scrapedAt": "2026-12-10T20:37:24.400Z"
     },
     {
       "id": "90-79569",
@@ -172160,7 +172547,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.252Z"
+      "scrapedAt": "2026-12-10T20:37:24.398Z"
     },
     {
       "id": "56-76864",
@@ -172614,7 +173001,7 @@
         "confidence": 0,
         "llm": false
       },
-      "scrapedAt": "2026-12-09T18:43:56.376Z"
+      "scrapedAt": "2026-12-10T20:37:24.496Z"
     },
     {
       "id": "181-69574",
@@ -172652,7 +173039,7 @@
         "confidence": 0,
         "llm": false
       },
-      "scrapedAt": "2026-12-09T18:43:56.376Z"
+      "scrapedAt": "2026-12-10T20:37:24.496Z"
     },
     {
       "id": "181-69572",
@@ -172690,7 +173077,7 @@
         "confidence": 0,
         "llm": false
       },
-      "scrapedAt": "2026-12-09T18:43:56.377Z"
+      "scrapedAt": "2026-12-10T20:37:24.496Z"
     },
     {
       "id": "90-66050",
@@ -172751,7 +173138,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.258Z"
+      "scrapedAt": "2026-12-10T20:37:24.403Z"
     },
     {
       "id": "90-65851",
@@ -172813,7 +173200,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.263Z"
+      "scrapedAt": "2026-12-10T20:37:24.407Z"
     },
     {
       "id": "90-65769",
@@ -172870,7 +173257,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.266Z"
+      "scrapedAt": "2026-12-10T20:37:24.409Z"
     },
     {
       "id": "90-65305",
@@ -172930,7 +173317,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.269Z"
+      "scrapedAt": "2026-12-10T20:37:24.412Z"
     },
     {
       "id": "90-65306",
@@ -172990,7 +173377,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.271Z"
+      "scrapedAt": "2026-12-10T20:37:24.414Z"
     },
     {
       "id": "90-65913",
@@ -173042,7 +173429,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.261Z"
+      "scrapedAt": "2026-12-10T20:37:24.405Z"
     },
     {
       "id": "90-64703",
@@ -173103,7 +173490,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.273Z"
+      "scrapedAt": "2026-12-10T20:37:24.415Z"
     },
     {
       "id": "90-64676",
@@ -173162,7 +173549,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.276Z"
+      "scrapedAt": "2026-12-10T20:37:24.417Z"
     },
     {
       "id": "53-65712",
@@ -173202,7 +173589,7 @@
         "confidence": 0.38,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.133Z"
+      "scrapedAt": "2026-12-10T20:37:24.303Z"
     },
     {
       "id": "90-64593",
@@ -173259,7 +173646,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.278Z"
+      "scrapedAt": "2026-12-10T20:37:24.419Z"
     },
     {
       "id": "90-64359",
@@ -173319,7 +173706,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.280Z"
+      "scrapedAt": "2026-12-10T20:37:24.421Z"
     },
     {
       "id": "43-64279",
@@ -173448,7 +173835,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.283Z"
+      "scrapedAt": "2026-12-10T20:37:24.423Z"
     },
     {
       "id": "90-62651",
@@ -173508,7 +173895,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.288Z"
+      "scrapedAt": "2026-12-10T20:37:24.427Z"
     },
     {
       "id": "90-62949",
@@ -173566,7 +173953,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.286Z"
+      "scrapedAt": "2026-12-10T20:37:24.425Z"
     },
     {
       "id": "90-62653",
@@ -173628,7 +174015,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.291Z"
+      "scrapedAt": "2026-12-10T20:37:24.429Z"
     },
     {
       "id": "90-62593",
@@ -173693,7 +174080,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.294Z"
+      "scrapedAt": "2026-12-10T20:37:24.431Z"
     },
     {
       "id": "90-62538",
@@ -173754,7 +174141,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.296Z"
+      "scrapedAt": "2026-12-10T20:37:24.433Z"
     },
     {
       "id": "90-62189",
@@ -173810,7 +174197,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.298Z"
+      "scrapedAt": "2026-12-10T20:37:24.434Z"
     },
     {
       "id": "90-62112",
@@ -173869,7 +174256,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.301Z"
+      "scrapedAt": "2026-12-10T20:37:24.436Z"
     },
     {
       "id": "90-61950",
@@ -173929,7 +174316,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.303Z"
+      "scrapedAt": "2026-12-10T20:37:24.438Z"
     },
     {
       "id": "90-61955",
@@ -173990,7 +174377,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.305Z"
+      "scrapedAt": "2026-12-10T20:37:24.440Z"
     },
     {
       "id": "90-61954",
@@ -174049,7 +174436,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.307Z"
+      "scrapedAt": "2026-12-10T20:37:24.442Z"
     },
     {
       "id": "90-61801",
@@ -174107,7 +174494,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.310Z"
+      "scrapedAt": "2026-12-10T20:37:24.443Z"
     },
     {
       "id": "90-61403",
@@ -174163,7 +174550,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.312Z"
+      "scrapedAt": "2026-12-10T20:37:24.445Z"
     },
     {
       "id": "90-59873",
@@ -174222,7 +174609,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.314Z"
+      "scrapedAt": "2026-12-10T20:37:24.447Z"
     },
     {
       "id": "90-57578",
@@ -174279,7 +174666,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.316Z"
+      "scrapedAt": "2026-12-10T20:37:24.449Z"
     },
     {
       "id": "90-57579",
@@ -174338,7 +174725,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.318Z"
+      "scrapedAt": "2026-12-10T20:37:24.450Z"
     },
     {
       "id": "90-56473",
@@ -174394,7 +174781,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.321Z"
+      "scrapedAt": "2026-12-10T20:37:24.452Z"
     },
     {
       "id": "90-55572",
@@ -174453,7 +174840,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.324Z"
+      "scrapedAt": "2026-12-10T20:37:24.454Z"
     },
     {
       "id": "90-55573",
@@ -174516,7 +174903,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.326Z"
+      "scrapedAt": "2026-12-10T20:37:24.455Z"
     },
     {
       "id": "90-54966",
@@ -174575,7 +174962,7 @@
         "confidence": 0.88,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.328Z"
+      "scrapedAt": "2026-12-10T20:37:24.457Z"
     },
     {
       "id": "90-52415",
@@ -174637,7 +175024,7 @@
         "confidence": 1,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.330Z"
+      "scrapedAt": "2026-12-10T20:37:24.458Z"
     },
     {
       "id": "51-50518",
@@ -175326,7 +175713,7 @@
         "confidence": 0,
         "llm": true
       },
-      "scrapedAt": "2026-12-09T18:43:56.139Z"
+      "scrapedAt": "2026-12-10T20:37:24.308Z"
     },
     {
       "id": "91-29200",
