@@ -160,7 +160,7 @@ check(await exists('functions/oglas/[[path]].ts'), 'the redirect function is in 
 // A listing page's description is what a search result shows under the title.
 // The default one on every listing would make them all look like one page.
 check(
-  /<meta name="description" content="[^"]*(KM|održano|Ročište)/.test(listingHtml),
+  /<meta name="description" content="[^"]*(KM|održano|[Rr]očište)/.test(listingHtml),
   'listing pages carry their own description',
 );
 check(!listingHtml.includes('<!--'), 'no HTML comments shipped in listing pages');
