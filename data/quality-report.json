@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T11:28:43.501Z",
-  "listings": 3065,
-  "comparable": 301,
-  "disagreements": 59,
+  "generatedAt": "2026-12-17T20:58:58.480Z",
+  "listings": 3067,
+  "comparable": 298,
+  "disagreements": 56,
   "byField": {
-    "appraisedValue": 43,
-    "saleTime": 4,
+    "appraisedValue": 41,
     "startingPrice": 8,
     "caseNumber": 3,
+    "saleTime": 3,
     "deposit": 1
   },
   "worst": [
@@ -192,42 +192,6 @@
       "ratio": 2.1
     },
     {
-      "id": "80-238819",
-      "court": "Osnovni sud u Bijeljini",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/80/article/238819",
-      "field": "saleTime",
-      "llm": "12:00",
-      "rules": "15:00",
-      "ratio": null
-    },
-    {
-      "id": "90-127488",
-      "court": "Osnovni sud Brčko distrikta BiH",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/127488",
-      "field": "saleTime",
-      "llm": "11:00",
-      "rules": "12:00",
-      "ratio": null
-    },
-    {
-      "id": "25-102068",
-      "court": "Općinski sud u Orašju",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/25/article/102068",
-      "field": "saleTime",
-      "llm": "11:00",
-      "rules": "10:00",
-      "ratio": null
-    },
-    {
-      "id": "25-81648",
-      "court": "Općinski sud u Orašju",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/25/article/81648",
-      "field": "saleTime",
-      "llm": "11:30",
-      "rules": "11:00",
-      "ratio": null
-    },
-    {
       "id": "90-82561",
       "court": "Osnovni sud Brčko distrikta BiH",
       "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/82561",
@@ -255,21 +219,21 @@
       "ratio": 1.5
     },
     {
-      "id": "90-214538",
-      "court": "Osnovni sud Brčko distrikta BiH",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/214538",
-      "field": "startingPrice",
-      "llm": 68024.03,
-      "rules": 102036.05,
-      "ratio": 1.5
-    },
-    {
       "id": "90-214533",
       "court": "Osnovni sud Brčko distrikta BiH",
       "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/214533",
       "field": "startingPrice",
       "llm": 24834.5,
       "rules": 37251.74,
+      "ratio": 1.5
+    },
+    {
+      "id": "90-214538",
+      "court": "Osnovni sud Brčko distrikta BiH",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/214538",
+      "field": "startingPrice",
+      "llm": 68024.03,
+      "rules": 102036.05,
       "ratio": 1.5
     },
     {
@@ -324,6 +288,33 @@
       "field": "caseNumber",
       "llm": "32 0 St 447703 23 St",
       "rules": "27 0 Ip 055417 23 Kom",
+      "ratio": null
+    },
+    {
+      "id": "90-127488",
+      "court": "Osnovni sud Brčko distrikta BiH",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/127488",
+      "field": "saleTime",
+      "llm": "11:00",
+      "rules": "12:00",
+      "ratio": null
+    },
+    {
+      "id": "25-102068",
+      "court": "Općinski sud u Orašju",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/25/article/102068",
+      "field": "saleTime",
+      "llm": "11:00",
+      "rules": "10:00",
+      "ratio": null
+    },
+    {
+      "id": "25-81648",
+      "court": "Općinski sud u Orašju",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/25/article/81648",
+      "field": "saleTime",
+      "llm": "11:30",
+      "rules": "11:00",
       "ratio": null
     },
     {
