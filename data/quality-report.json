@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-29T00:52:40.438Z",
-  "listings": 3090,
-  "comparable": 298,
-  "disagreements": 53,
+  "generatedAt": "2026-12-29T13:20:06.511Z",
+  "listings": 3093,
+  "comparable": 289,
+  "disagreements": 48,
   "byField": {
-    "appraisedValue": 40,
-    "startingPrice": 6,
+    "appraisedValue": 37,
+    "startingPrice": 5,
     "caseNumber": 3,
-    "saleTime": 3,
-    "deposit": 1
+    "deposit": 1,
+    "saleTime": 2
   },
   "worst": [
     {
@@ -72,15 +72,6 @@
       "field": "appraisedValue",
       "llm": 19833.36,
       "rules": 79333.44,
-      "ratio": 4
-    },
-    {
-      "id": "90-150407",
-      "court": "Osnovni sud Brčko distrikta BiH",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/150407",
-      "field": "appraisedValue",
-      "llm": 45470.43,
-      "rules": 181881.72,
       "ratio": 4
     },
     {
@@ -156,6 +147,15 @@
       "ratio": 2.92
     },
     {
+      "id": "90-247234",
+      "court": "Osnovni sud Brčko distrikta BiH",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/247234",
+      "field": "appraisedValue",
+      "llm": 232638.29,
+      "rules": 600982.25,
+      "ratio": 2.58
+    },
+    {
       "id": "94-149658",
       "court": "Osnovni sud u Foči",
       "sourceUrl": "https://pravosudje.ba/vstvfo/B/94/article/149658",
@@ -201,13 +201,13 @@
       "ratio": 16.92
     },
     {
-      "id": "90-126157",
+      "id": "90-247234",
       "court": "Osnovni sud Brčko distrikta BiH",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/126157",
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/247234",
       "field": "startingPrice",
-      "llm": 53677.95,
-      "rules": 26838.97,
-      "ratio": 2
+      "llm": 45235.23,
+      "rules": 67852.84,
+      "ratio": 1.5
     },
     {
       "id": "90-241700",
@@ -216,15 +216,6 @@
       "field": "startingPrice",
       "llm": 24834.5,
       "rules": 37251.74,
-      "ratio": 1.5
-    },
-    {
-      "id": "90-128248",
-      "court": "Osnovni sud Brčko distrikta BiH",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/128248",
-      "field": "startingPrice",
-      "llm": 6239.82,
-      "rules": 9359.74,
       "ratio": 1.5
     },
     {
@@ -273,13 +264,13 @@
       "ratio": null
     },
     {
-      "id": "90-127488",
+      "id": "90-112707",
       "court": "Osnovni sud Brčko distrikta BiH",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/127488",
-      "field": "saleTime",
-      "llm": "11:00",
-      "rules": "12:00",
-      "ratio": null
+      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/112707",
+      "field": "deposit",
+      "llm": 33046.3,
+      "rules": 33.05,
+      "ratio": 999.89
     },
     {
       "id": "25-102068",
@@ -298,15 +289,6 @@
       "llm": "11:30",
       "rules": "11:00",
       "ratio": null
-    },
-    {
-      "id": "90-112707",
-      "court": "Osnovni sud Brčko distrikta BiH",
-      "sourceUrl": "https://pravosudje.ba/vstvfo/B/90/article/112707",
-      "field": "deposit",
-      "llm": 33046.3,
-      "rules": 33.05,
-      "ratio": 999.89
     }
   ]
 }
